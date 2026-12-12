@@ -1,0 +1,61 @@
+{
+  "trained_at": "2026-12-12T08:25+00:00",
+  "trained_until": "2026-11-21",
+  "features": [
+    "settlement_period",
+    "day_of_week",
+    "is_weekend",
+    "is_holiday",
+    "is_christmas",
+    "doy_sin",
+    "doy_cos",
+    "years_since_2018",
+    "temperature",
+    "temperature_24h",
+    "heating_degrees",
+    "temperature_change_2d",
+    "temperature_change_7d",
+    "radiation",
+    "cloud_cover",
+    "wind_speed",
+    "solar_est",
+    "wind_est",
+    "level_7d",
+    "lag_2d_ratio",
+    "lag_7d_ratio",
+    "lag_14d_ratio",
+    "daily_mean_2d_ratio",
+    "daily_peak_2d_ratio",
+    "night_1d_ratio",
+    "night_1d_vs_2d"
+  ],
+  "params": {
+    "learning_rate": 0.05,
+    "num_leaves": 63,
+    "min_data_in_leaf": 50,
+    "feature_fraction": 0.8,
+    "bagging_fraction": 0.8,
+    "bagging_freq": 1,
+    "lambda_l2": 1.0,
+    "verbose": -1
+  },
+  "trees": {
+    "0.1": 290,
+    "0.5": 1419,
+    "0.9": 1561
+  },
+  "interval_width": 0.012979879663431873,
+  "backtest": {
+    "test_start": "2025-01-01",
+    "test_end": "2026-11-21",
+    "test_half_hours": 33112,
+    "model_mape": 3.2245127272251977,
+    "model_mae_mw": 802.1686908538549,
+    "naive_mape": 8.450503883853731,
+    "interval_coverage": 64.27277120077314,
+    "compared_half_hours": 33112,
+    "model_mape_vs_outturn": 3.2131961865516137,
+    "neso_mape": 2.903035469203006,
+    "test_weather": "day-ahead"
+  }
+}
