@@ -1,0 +1,7156 @@
+{
+ "built_at": "2026-12-26T14:21+00:00",
+ "meta": {
+  "trained_at": "2026-12-26T14:21+00:00",
+  "trained_until": "2026-12-05",
+  "features": [
+   "settlement_period",
+   "day_of_week",
+   "is_weekend",
+   "is_holiday",
+   "is_christmas",
+   "doy_sin",
+   "doy_cos",
+   "years_since_2018",
+   "temperature",
+   "temperature_24h",
+   "heating_degrees",
+   "temperature_change_2d",
+   "temperature_change_7d",
+   "radiation",
+   "cloud_cover",
+   "wind_speed",
+   "solar_est",
+   "wind_est",
+   "level_7d",
+   "lag_2d_ratio",
+   "lag_7d_ratio",
+   "lag_14d_ratio",
+   "daily_mean_2d_ratio",
+   "daily_peak_2d_ratio",
+   "night_1d_ratio",
+   "night_1d_vs_2d"
+  ],
+  "params": {
+   "learning_rate": 0.05,
+   "num_leaves": 63,
+   "min_data_in_leaf": 50,
+   "feature_fraction": 0.8,
+   "bagging_fraction": 0.8,
+   "bagging_freq": 1,
+   "lambda_l2": 1.0,
+   "verbose": -1
+  },
+  "trees": {
+   "0.1": 311,
+   "0.5": 1966,
+   "0.9": 594
+  },
+  "interval_width": 0.012262201678710345,
+  "backtest": {
+   "test_start": "2025-01-01",
+   "test_end": "2026-12-05",
+   "test_half_hours": 33784,
+   "model_mape": 3.199342884926182,
+   "model_mae_mw": 798.8985237976561,
+   "naive_mape": 8.421027922322402,
+   "interval_coverage": 64.42102770542269,
+   "compared_half_hours": 33784,
+   "model_mape_vs_outturn": 3.1995263180749545,
+   "neso_mape": 2.8862339805236252,
+   "test_weather": "day-ahead"
+  }
+ },
+ "latest": {
+  "date": "2026-12-27",
+  "issued_at": "2026-12-26T14:21+00:00",
+  "model_trained_until": "2026-12-05",
+  "half_hours": [
+   {
+    "period": 1,
+    "start_utc": "2026-12-27T00:00:00+00:00",
+    "p10": 19112,
+    "p50": 20727,
+    "p90": 21600
+   },
+   {
+    "period": 2,
+    "start_utc": "2026-12-27T00:30:00+00:00",
+    "p10": 20151,
+    "p50": 21133,
+    "p90": 22242
+   },
+   {
+    "period": 3,
+    "start_utc": "2026-12-27T01:00:00+00:00",
+    "p10": 18943,
+    "p50": 20825,
+    "p90": 21683
+   },
+   {
+    "period": 4,
+    "start_utc": "2026-12-27T01:30:00+00:00",
+    "p10": 18014,
+    "p50": 20198,
+    "p90": 20985
+   },
+   {
+    "period": 5,
+    "start_utc": "2026-12-27T02:00:00+00:00",
+    "p10": 17915,
+    "p50": 19980,
+    "p90": 20654
+   },
+   {
+    "period": 6,
+    "start_utc": "2026-12-27T02:30:00+00:00",
+    "p10": 17845,
+    "p50": 19509,
+    "p90": 20101
+   },
+   {
+    "period": 7,
+    "start_utc": "2026-12-27T03:00:00+00:00",
+    "p10": 17806,
+    "p50": 19055,
+    "p90": 19461
+   },
+   {
+    "period": 8,
+    "start_utc": "2026-12-27T03:30:00+00:00",
+    "p10": 16723,
+    "p50": 18493,
+    "p90": 18990
+   },
+   {
+    "period": 9,
+    "start_utc": "2026-12-27T04:00:00+00:00",
+    "p10": 16152,
+    "p50": 17897,
+    "p90": 18753
+   },
+   {
+    "period": 10,
+    "start_utc": "2026-12-27T04:30:00+00:00",
+    "p10": 16225,
+    "p50": 17989,
+    "p90": 18648
+   },
+   {
+    "period": 11,
+    "start_utc": "2026-12-27T05:00:00+00:00",
+    "p10": 16624,
+    "p50": 18152,
+    "p90": 19002
+   },
+   {
+    "period": 12,
+    "start_utc": "2026-12-27T05:30:00+00:00",
+    "p10": 16566,
+    "p50": 17955,
+    "p90": 19038
+   },
+   {
+    "period": 13,
+    "start_utc": "2026-12-27T06:00:00+00:00",
+    "p10": 16793,
+    "p50": 18553,
+    "p90": 19882
+   },
+   {
+    "period": 14,
+    "start_utc": "2026-12-27T06:30:00+00:00",
+    "p10": 16979,
+    "p50": 19120,
+    "p90": 20460
+   },
+   {
+    "period": 15,
+    "start_utc": "2026-12-27T07:00:00+00:00",
+    "p10": 17910,
+    "p50": 19897,
+    "p90": 21500
+   },
+   {
+    "period": 16,
+    "start_utc": "2026-12-27T07:30:00+00:00",
+    "p10": 18846,
+    "p50": 20854,
+    "p90": 21518
+   },
+   {
+    "period": 17,
+    "start_utc": "2026-12-27T08:00:00+00:00",
+    "p10": 21275,
+    "p50": 21796,
+    "p90": 23474
+   },
+   {
+    "period": 18,
+    "start_utc": "2026-12-27T08:30:00+00:00",
+    "p10": 21947,
+    "p50": 23135,
+    "p90": 24830
+   },
+   {
+    "period": 19,
+    "start_utc": "2026-12-27T09:00:00+00:00",
+    "p10": 23051,
+    "p50": 24117,
+    "p90": 26429
+   },
+   {
+    "period": 20,
+    "start_utc": "2026-12-27T09:30:00+00:00",
+    "p10": 24527,
+    "p50": 25236,
+    "p90": 27134
+   },
+   {
+    "period": 21,
+    "start_utc": "2026-12-27T10:00:00+00:00",
+    "p10": 24749,
+    "p50": 25422,
+    "p90": 27602
+   },
+   {
+    "period": 22,
+    "start_utc": "2026-12-27T10:30:00+00:00",
+    "p10": 24573,
+    "p50": 25492,
+    "p90": 27373
+   },
+   {
+    "period": 23,
+    "start_utc": "2026-12-27T11:00:00+00:00",
+    "p10": 24707,
+    "p50": 26569,
+    "p90": 27974
+   },
+   {
+    "period": 24,
+    "start_utc": "2026-12-27T11:30:00+00:00",
+    "p10": 25125,
+    "p50": 27188,
+    "p90": 28071
+   },
+   {
+    "period": 25,
+    "start_utc": "2026-12-27T12:00:00+00:00",
+    "p10": 25766,
+    "p50": 27665,
+    "p90": 29186
+   },
+   {
+    "period": 26,
+    "start_utc": "2026-12-27T12:30:00+00:00",
+    "p10": 26040,
+    "p50": 27596,
+    "p90": 29323
+   },
+   {
+    "period": 27,
+    "start_utc": "2026-12-27T13:00:00+00:00",
+    "p10": 26265,
+    "p50": 27742,
+    "p90": 29520
+   },
+   {
+    "period": 28,
+    "start_utc": "2026-12-27T13:30:00+00:00",
+    "p10": 26509,
+    "p50": 28141,
+    "p90": 30044
+   },
+   {
+    "period": 29,
+    "start_utc": "2026-12-27T14:00:00+00:00",
+    "p10": 26672,
+    "p50": 28562,
+    "p90": 30312
+   },
+   {
+    "period": 30,
+    "start_utc": "2026-12-27T14:30:00+00:00",
+    "p10": 26314,
+    "p50": 28742,
+    "p90": 29977
+   },
+   {
+    "period": 31,
+    "start_utc": "2026-12-27T15:00:00+00:00",
+    "p10": 26446,
+    "p50": 28679,
+    "p90": 29879
+   },
+   {
+    "period": 32,
+    "start_utc": "2026-12-27T15:30:00+00:00",
+    "p10": 26529,
+    "p50": 28737,
+    "p90": 30410
+   },
+   {
+    "period": 33,
+    "start_utc": "2026-12-27T16:00:00+00:00",
+    "p10": 26789,
+    "p50": 28948,
+    "p90": 31107
+   },
+   {
+    "period": 34,
+    "start_utc": "2026-12-27T16:30:00+00:00",
+    "p10": 26973,
+    "p50": 30435,
+    "p90": 32159
+   },
+   {
+    "period": 35,
+    "start_utc": "2026-12-27T17:00:00+00:00",
+    "p10": 27151,
+    "p50": 30685,
+    "p90": 32079
+   },
+   {
+    "period": 36,
+    "start_utc": "2026-12-27T17:30:00+00:00",
+    "p10": 26884,
+    "p50": 30543,
+    "p90": 32103
+   },
+   {
+    "period": 37,
+    "start_utc": "2026-12-27T18:00:00+00:00",
+    "p10": 26167,
+    "p50": 29687,
+    "p90": 31279
+   },
+   {
+    "period": 38,
+    "start_utc": "2026-12-27T18:30:00+00:00",
+    "p10": 25818,
+    "p50": 28753,
+    "p90": 30367
+   },
+   {
+    "period": 39,
+    "start_utc": "2026-12-27T19:00:00+00:00",
+    "p10": 24728,
+    "p50": 28022,
+    "p90": 29862
+   },
+   {
+    "period": 40,
+    "start_utc": "2026-12-27T19:30:00+00:00",
+    "p10": 24130,
+    "p50": 27346,
+    "p90": 29040
+   },
+   {
+    "period": 41,
+    "start_utc": "2026-12-27T20:00:00+00:00",
+    "p10": 22799,
+    "p50": 26887,
+    "p90": 28261
+   },
+   {
+    "period": 42,
+    "start_utc": "2026-12-27T20:30:00+00:00",
+    "p10": 22607,
+    "p50": 26349,
+    "p90": 27377
+   },
+   {
+    "period": 43,
+    "start_utc": "2026-12-27T21:00:00+00:00",
+    "p10": 19340,
+    "p50": 24499,
+    "p90": 26012
+   },
+   {
+    "period": 44,
+    "start_utc": "2026-12-27T21:30:00+00:00",
+    "p10": 17763,
+    "p50": 23243,
+    "p90": 25076
+   },
+   {
+    "period": 45,
+    "start_utc": "2026-12-27T22:00:00+00:00",
+    "p10": 16834,
+    "p50": 22085,
+    "p90": 22802
+   },
+   {
+    "period": 46,
+    "start_utc": "2026-12-27T22:30:00+00:00",
+    "p10": 16548,
+    "p50": 20899,
+    "p90": 21796
+   },
+   {
+    "period": 47,
+    "start_utc": "2026-12-27T23:00:00+00:00",
+    "p10": 16335,
+    "p50": 20106,
+    "p90": 21216
+   },
+   {
+    "period": 48,
+    "start_utc": "2026-12-27T23:30:00+00:00",
+    "p10": 16555,
+    "p50": 19758,
+    "p90": 20631
+   }
+  ]
+ },
+ "daily": [
+  {
+   "settlement_date": "2025-01-01",
+   "model": 3.471,
+   "neso": 1.703
+  },
+  {
+   "settlement_date": "2025-01-02",
+   "model": 3.43,
+   "neso": 3.612
+  },
+  {
+   "settlement_date": "2025-01-03",
+   "model": 2.272,
+   "neso": 2.883
+  },
+  {
+   "settlement_date": "2025-01-04",
+   "model": 1.323,
+   "neso": 2.38
+  },
+  {
+   "settlement_date": "2025-01-05",
+   "model": 2.791,
+   "neso": 2.498
+  },
+  {
+   "settlement_date": "2025-01-06",
+   "model": 3.024,
+   "neso": 1.484
+  },
+  {
+   "settlement_date": "2025-01-07",
+   "model": 4.791,
+   "neso": 3.942
+  },
+  {
+   "settlement_date": "2025-01-08",
+   "model": 5.637,
+   "neso": 1.611
+  },
+  {
+   "settlement_date": "2025-01-09",
+   "model": 2.779,
+   "neso": 1.554
+  },
+  {
+   "settlement_date": "2025-01-10",
+   "model": 1.531,
+   "neso": 1.019
+  },
+  {
+   "settlement_date": "2025-01-11",
+   "model": 2.156,
+   "neso": 1.106
+  },
+  {
+   "settlement_date": "2025-01-12",
+   "model": 1.752,
+   "neso": 2.113
+  },
+  {
+   "settlement_date": "2025-01-13",
+   "model": 2.021,
+   "neso": 1.388
+  },
+  {
+   "settlement_date": "2025-01-14",
+   "model": 3.462,
+   "neso": 2.723
+  },
+  {
+   "settlement_date": "2025-01-15",
+   "model": 4.056,
+   "neso": 4.804
+  },
+  {
+   "settlement_date": "2025-01-16",
+   "model": 2.006,
+   "neso": 2.405
+  },
+  {
+   "settlement_date": "2025-01-17",
+   "model": 1.517,
+   "neso": 1.129
+  },
+  {
+   "settlement_date": "2025-01-18",
+   "model": 2.554,
+   "neso": 2.207
+  },
+  {
+   "settlement_date": "2025-01-19",
+   "model": 1.699,
+   "neso": 1.843
+  },
+  {
+   "settlement_date": "2025-01-20",
+   "model": 2.172,
+   "neso": 2.259
+  },
+  {
+   "settlement_date": "2025-01-21",
+   "model": 1.952,
+   "neso": 3.399
+  },
+  {
+   "settlement_date": "2025-01-22",
+   "model": 1.034,
+   "neso": 1.549
+  },
+  {
+   "settlement_date": "2025-01-23",
+   "model": 1.842,
+   "neso": 1.045
+  },
+  {
+   "settlement_date": "2025-01-24",
+   "model": 1.853,
+   "neso": 2.277
+  },
+  {
+   "settlement_date": "2025-01-25",
+   "model": 1.643,
+   "neso": 2.562
+  },
+  {
+   "settlement_date": "2025-01-26",
+   "model": 1.691,
+   "neso": 2.041
+  },
+  {
+   "settlement_date": "2025-01-27",
+   "model": 1.439,
+   "neso": 1.536
+  },
+  {
+   "settlement_date": "2025-01-28",
+   "model": 1.417,
+   "neso": 3.013
+  },
+  {
+   "settlement_date": "2025-01-29",
+   "model": 3.473,
+   "neso": 1.206
+  },
+  {
+   "settlement_date": "2025-01-30",
+   "model": 2.894,
+   "neso": 2.631
+  },
+  {
+   "settlement_date": "2025-01-31",
+   "model": 1.177,
+   "neso": 2.001
+  },
+  {
+   "settlement_date": "2025-02-01",
+   "model": 2.731,
+   "neso": 3.641
+  },
+  {
+   "settlement_date": "2025-02-02",
+   "model": 1.7,
+   "neso": 2.582
+  },
+  {
+   "settlement_date": "2025-02-03",
+   "model": 1.953,
+   "neso": 2.801
+  },
+  {
+   "settlement_date": "2025-02-04",
+   "model": 1.829,
+   "neso": 1.738
+  },
+  {
+   "settlement_date": "2025-02-05",
+   "model": 1.874,
+   "neso": 0.925
+  },
+  {
+   "settlement_date": "2025-02-06",
+   "model": 1.995,
+   "neso": 1.914
+  },
+  {
+   "settlement_date": "2025-02-07",
+   "model": 2.671,
+   "neso": 2.549
+  },
+  {
+   "settlement_date": "2025-02-08",
+   "model": 2.709,
+   "neso": 1.828
+  },
+  {
+   "settlement_date": "2025-02-09",
+   "model": 1.536,
+   "neso": 2.316
+  },
+  {
+   "settlement_date": "2025-02-10",
+   "model": 1.842,
+   "neso": 1.714
+  },
+  {
+   "settlement_date": "2025-02-11",
+   "model": 2.035,
+   "neso": 1.974
+  },
+  {
+   "settlement_date": "2025-02-12",
+   "model": 3.257,
+   "neso": 2.019
+  },
+  {
+   "settlement_date": "2025-02-13",
+   "model": 2.486,
+   "neso": 2.391
+  },
+  {
+   "settlement_date": "2025-02-14",
+   "model": 2.431,
+   "neso": 2.322
+  },
+  {
+   "settlement_date": "2025-02-15",
+   "model": 1.944,
+   "neso": 1.604
+  },
+  {
+   "settlement_date": "2025-02-16",
+   "model": 1.203,
+   "neso": 1.208
+  },
+  {
+   "settlement_date": "2025-02-17",
+   "model": 1.19,
+   "neso": 1.386
+  },
+  {
+   "settlement_date": "2025-02-18",
+   "model": 2.806,
+   "neso": 2.028
+  },
+  {
+   "settlement_date": "2025-02-19",
+   "model": 2.138,
+   "neso": 2.519
+  },
+  {
+   "settlement_date": "2025-02-20",
+   "model": 2.38,
+   "neso": 2.43
+  },
+  {
+   "settlement_date": "2025-02-21",
+   "model": 3.891,
+   "neso": 2.33
+  },
+  {
+   "settlement_date": "2025-02-22",
+   "model": 4.879,
+   "neso": 3.009
+  },
+  {
+   "settlement_date": "2025-02-23",
+   "model": 3.472,
+   "neso": 3.144
+  },
+  {
+   "settlement_date": "2025-02-24",
+   "model": 2.686,
+   "neso": 3.565
+  },
+  {
+   "settlement_date": "2025-02-25",
+   "model": 4.295,
+   "neso": 6.86
+  },
+  {
+   "settlement_date": "2025-02-26",
+   "model": 2.19,
+   "neso": 2.254
+  },
+  {
+   "settlement_date": "2025-02-27",
+   "model": 1.872,
+   "neso": 1.854
+  },
+  {
+   "settlement_date": "2025-02-28",
+   "model": 2.259,
+   "neso": 2.452
+  },
+  {
+   "settlement_date": "2025-03-01",
+   "model": 1.738,
+   "neso": 3.798
+  },
+  {
+   "settlement_date": "2025-03-02",
+   "model": 2.284,
+   "neso": 3.18
+  },
+  {
+   "settlement_date": "2025-03-03",
+   "model": 2.928,
+   "neso": 2.313
+  },
+  {
+   "settlement_date": "2025-03-04",
+   "model": 2.351,
+   "neso": 2.307
+  },
+  {
+   "settlement_date": "2025-03-05",
+   "model": 1.835,
+   "neso": 2.156
+  },
+  {
+   "settlement_date": "2025-03-06",
+   "model": 1.285,
+   "neso": 2.901
+  },
+  {
+   "settlement_date": "2025-03-07",
+   "model": 2.051,
+   "neso": 5.358
+  },
+  {
+   "settlement_date": "2025-03-08",
+   "model": 2.554,
+   "neso": 4.058
+  },
+  {
+   "settlement_date": "2025-03-09",
+   "model": 2.702,
+   "neso": 5.87
+  },
+  {
+   "settlement_date": "2025-03-10",
+   "model": 1.586,
+   "neso": 2.215
+  },
+  {
+   "settlement_date": "2025-03-11",
+   "model": 2.105,
+   "neso": 1.853
+  },
+  {
+   "settlement_date": "2025-03-12",
+   "model": 1.542,
+   "neso": 1.299
+  },
+  {
+   "settlement_date": "2025-03-13",
+   "model": 2.297,
+   "neso": 1.694
+  },
+  {
+   "settlement_date": "2025-03-14",
+   "model": 2.16,
+   "neso": 2.824
+  },
+  {
+   "settlement_date": "2025-03-15",
+   "model": 1.935,
+   "neso": 2.957
+  },
+  {
+   "settlement_date": "2025-03-16",
+   "model": 6.402,
+   "neso": 1.672
+  },
+  {
+   "settlement_date": "2025-03-17",
+   "model": 5.327,
+   "neso": 3.9
+  },
+  {
+   "settlement_date": "2025-03-18",
+   "model": 3.376,
+   "neso": 4.386
+  },
+  {
+   "settlement_date": "2025-03-19",
+   "model": 1.106,
+   "neso": 2.794
+  },
+  {
+   "settlement_date": "2025-03-20",
+   "model": 2.591,
+   "neso": 4.468
+  },
+  {
+   "settlement_date": "2025-03-21",
+   "model": 3.748,
+   "neso": 3.87
+  },
+  {
+   "settlement_date": "2025-03-22",
+   "model": 3.604,
+   "neso": 3.78
+  },
+  {
+   "settlement_date": "2025-03-23",
+   "model": 3.799,
+   "neso": 4.581
+  },
+  {
+   "settlement_date": "2025-03-24",
+   "model": 2.445,
+   "neso": 3.074
+  },
+  {
+   "settlement_date": "2025-03-25",
+   "model": 1.438,
+   "neso": 1.439
+  },
+  {
+   "settlement_date": "2025-03-26",
+   "model": 2.102,
+   "neso": 2.508
+  },
+  {
+   "settlement_date": "2025-03-27",
+   "model": 2.054,
+   "neso": 1.654
+  },
+  {
+   "settlement_date": "2025-03-28",
+   "model": 3.511,
+   "neso": 4.144
+  },
+  {
+   "settlement_date": "2025-03-29",
+   "model": 3.312,
+   "neso": 3.092
+  },
+  {
+   "settlement_date": "2025-03-30",
+   "model": 4.201,
+   "neso": 7.005
+  },
+  {
+   "settlement_date": "2025-03-31",
+   "model": 2.938,
+   "neso": 3.908
+  },
+  {
+   "settlement_date": "2025-04-01",
+   "model": 3.425,
+   "neso": 7.07
+  },
+  {
+   "settlement_date": "2025-04-02",
+   "model": 2.499,
+   "neso": 4.97
+  },
+  {
+   "settlement_date": "2025-04-03",
+   "model": 2.463,
+   "neso": 2.784
+  },
+  {
+   "settlement_date": "2025-04-04",
+   "model": 4.521,
+   "neso": 2.624
+  },
+  {
+   "settlement_date": "2025-04-05",
+   "model": 5.158,
+   "neso": 3.747
+  },
+  {
+   "settlement_date": "2025-04-06",
+   "model": 4.366,
+   "neso": 2.431
+  },
+  {
+   "settlement_date": "2025-04-07",
+   "model": 1.929,
+   "neso": 3.621
+  },
+  {
+   "settlement_date": "2025-04-08",
+   "model": 2.472,
+   "neso": 2.689
+  },
+  {
+   "settlement_date": "2025-04-09",
+   "model": 2.403,
+   "neso": 1.114
+  },
+  {
+   "settlement_date": "2025-04-10",
+   "model": 4.407,
+   "neso": 3.022
+  },
+  {
+   "settlement_date": "2025-04-11",
+   "model": 1.808,
+   "neso": 2.511
+  },
+  {
+   "settlement_date": "2025-04-12",
+   "model": 3.274,
+   "neso": 2.289
+  },
+  {
+   "settlement_date": "2025-04-13",
+   "model": 1.67,
+   "neso": 2.905
+  },
+  {
+   "settlement_date": "2025-04-14",
+   "model": 2.66,
+   "neso": 1.981
+  },
+  {
+   "settlement_date": "2025-04-15",
+   "model": 3.712,
+   "neso": 2.066
+  },
+  {
+   "settlement_date": "2025-04-16",
+   "model": 2.773,
+   "neso": 2.953
+  },
+  {
+   "settlement_date": "2025-04-17",
+   "model": 2.507,
+   "neso": 4.495
+  },
+  {
+   "settlement_date": "2025-04-18",
+   "model": 2.531,
+   "neso": 3.923
+  },
+  {
+   "settlement_date": "2025-04-19",
+   "model": 3.784,
+   "neso": 4.164
+  },
+  {
+   "settlement_date": "2025-04-20",
+   "model": 3.356,
+   "neso": 3.107
+  },
+  {
+   "settlement_date": "2025-04-21",
+   "model": 2.955,
+   "neso": 1.458
+  },
+  {
+   "settlement_date": "2025-04-22",
+   "model": 2.169,
+   "neso": 4.875
+  },
+  {
+   "settlement_date": "2025-04-23",
+   "model": 2.401,
+   "neso": 1.099
+  },
+  {
+   "settlement_date": "2025-04-24",
+   "model": 2.756,
+   "neso": 2.606
+  },
+  {
+   "settlement_date": "2025-04-25",
+   "model": 1.791,
+   "neso": 1.766
+  },
+  {
+   "settlement_date": "2025-04-26",
+   "model": 2.613,
+   "neso": 3.431
+  },
+  {
+   "settlement_date": "2025-04-27",
+   "model": 3.972,
+   "neso": 2.478
+  },
+  {
+   "settlement_date": "2025-04-28",
+   "model": 3.67,
+   "neso": 2.114
+  },
+  {
+   "settlement_date": "2025-04-29",
+   "model": 1.888,
+   "neso": 3.287
+  },
+  {
+   "settlement_date": "2025-04-30",
+   "model": 1.874,
+   "neso": 1.959
+  },
+  {
+   "settlement_date": "2025-05-01",
+   "model": 1.68,
+   "neso": 1.657
+  },
+  {
+   "settlement_date": "2025-05-02",
+   "model": 2.73,
+   "neso": 2.846
+  },
+  {
+   "settlement_date": "2025-05-03",
+   "model": 5.419,
+   "neso": 2.348
+  },
+  {
+   "settlement_date": "2025-05-04",
+   "model": 5.754,
+   "neso": 4.496
+  },
+  {
+   "settlement_date": "2025-05-05",
+   "model": 4.937,
+   "neso": 4.634
+  },
+  {
+   "settlement_date": "2025-05-06",
+   "model": 3.444,
+   "neso": 2.561
+  },
+  {
+   "settlement_date": "2025-05-07",
+   "model": 2.463,
+   "neso": 3.538
+  },
+  {
+   "settlement_date": "2025-05-08",
+   "model": 4.095,
+   "neso": 3.278
+  },
+  {
+   "settlement_date": "2025-05-09",
+   "model": 3.388,
+   "neso": 3.28
+  },
+  {
+   "settlement_date": "2025-05-10",
+   "model": 4.359,
+   "neso": 4.562
+  },
+  {
+   "settlement_date": "2025-05-11",
+   "model": 4.861,
+   "neso": 2.927
+  },
+  {
+   "settlement_date": "2025-05-12",
+   "model": 2.299,
+   "neso": 3.702
+  },
+  {
+   "settlement_date": "2025-05-13",
+   "model": 2.055,
+   "neso": 2.704
+  },
+  {
+   "settlement_date": "2025-05-14",
+   "model": 1.893,
+   "neso": 1.627
+  },
+  {
+   "settlement_date": "2025-05-15",
+   "model": 8.475,
+   "neso": 4.249
+  },
+  {
+   "settlement_date": "2025-05-16",
+   "model": 4.535,
+   "neso": 1.929
+  },
+  {
+   "settlement_date": "2025-05-17",
+   "model": 6.229,
+   "neso": 2.877
+  },
+  {
+   "settlement_date": "2025-05-18",
+   "model": 6.34,
+   "neso": 3.239
+  },
+  {
+   "settlement_date": "2025-05-19",
+   "model": 3.29,
+   "neso": 2.987
+  },
+  {
+   "settlement_date": "2025-05-20",
+   "model": 1.982,
+   "neso": 3.802
+  },
+  {
+   "settlement_date": "2025-05-21",
+   "model": 1.542,
+   "neso": 4.724
+  },
+  {
+   "settlement_date": "2025-05-22",
+   "model": 1.917,
+   "neso": 2.809
+  },
+  {
+   "settlement_date": "2025-05-23",
+   "model": 2.932,
+   "neso": 2.414
+  },
+  {
+   "settlement_date": "2025-05-24",
+   "model": 2.335,
+   "neso": 2.494
+  },
+  {
+   "settlement_date": "2025-05-25",
+   "model": 5.293,
+   "neso": 5.464
+  },
+  {
+   "settlement_date": "2025-05-26",
+   "model": 5.342,
+   "neso": 5.439
+  },
+  {
+   "settlement_date": "2025-05-27",
+   "model": 2.359,
+   "neso": 1.855
+  },
+  {
+   "settlement_date": "2025-05-28",
+   "model": 2.464,
+   "neso": 3.116
+  },
+  {
+   "settlement_date": "2025-05-29",
+   "model": 4.02,
+   "neso": 4.376
+  },
+  {
+   "settlement_date": "2025-05-30",
+   "model": 2.251,
+   "neso": 3.873
+  },
+  {
+   "settlement_date": "2025-05-31",
+   "model": 3.431,
+   "neso": 1.85
+  },
+  {
+   "settlement_date": "2025-06-01",
+   "model": 4.382,
+   "neso": 4.516
+  },
+  {
+   "settlement_date": "2025-06-02",
+   "model": 5.44,
+   "neso": 3.334
+  },
+  {
+   "settlement_date": "2025-06-03",
+   "model": 2.398,
+   "neso": 2.704
+  },
+  {
+   "settlement_date": "2025-06-04",
+   "model": 3.715,
+   "neso": 4.961
+  },
+  {
+   "settlement_date": "2025-06-05",
+   "model": 3.328,
+   "neso": 2.386
+  },
+  {
+   "settlement_date": "2025-06-06",
+   "model": 2.82,
+   "neso": 3.903
+  },
+  {
+   "settlement_date": "2025-06-07",
+   "model": 2.924,
+   "neso": 3.177
+  },
+  {
+   "settlement_date": "2025-06-08",
+   "model": 4.869,
+   "neso": 3.599
+  },
+  {
+   "settlement_date": "2025-06-09",
+   "model": 3.223,
+   "neso": 2.119
+  },
+  {
+   "settlement_date": "2025-06-10",
+   "model": 2.524,
+   "neso": 2.869
+  },
+  {
+   "settlement_date": "2025-06-11",
+   "model": 2.532,
+   "neso": 1.817
+  },
+  {
+   "settlement_date": "2025-06-12",
+   "model": 1.887,
+   "neso": 3.537
+  },
+  {
+   "settlement_date": "2025-06-13",
+   "model": 4.096,
+   "neso": 3.052
+  },
+  {
+   "settlement_date": "2025-06-14",
+   "model": 3.072,
+   "neso": 2.911
+  },
+  {
+   "settlement_date": "2025-06-15",
+   "model": 4.983,
+   "neso": 4.278
+  },
+  {
+   "settlement_date": "2025-06-16",
+   "model": 4.002,
+   "neso": 1.794
+  },
+  {
+   "settlement_date": "2025-06-17",
+   "model": 1.918,
+   "neso": 2.468
+  },
+  {
+   "settlement_date": "2025-06-18",
+   "model": 1.745,
+   "neso": 2.086
+  },
+  {
+   "settlement_date": "2025-06-19",
+   "model": 2.467,
+   "neso": 2.466
+  },
+  {
+   "settlement_date": "2025-06-20",
+   "model": 1.351,
+   "neso": 1.663
+  },
+  {
+   "settlement_date": "2025-06-21",
+   "model": 2.223,
+   "neso": 1.835
+  },
+  {
+   "settlement_date": "2025-06-22",
+   "model": 2.852,
+   "neso": 2.046
+  },
+  {
+   "settlement_date": "2025-06-23",
+   "model": 4.228,
+   "neso": 2.109
+  },
+  {
+   "settlement_date": "2025-06-24",
+   "model": 2.539,
+   "neso": 2.049
+  },
+  {
+   "settlement_date": "2025-06-25",
+   "model": 1.942,
+   "neso": 2.13
+  },
+  {
+   "settlement_date": "2025-06-26",
+   "model": 9.212,
+   "neso": 4.799
+  },
+  {
+   "settlement_date": "2025-06-27",
+   "model": 4.11,
+   "neso": 3.417
+  },
+  {
+   "settlement_date": "2025-06-28",
+   "model": 4.158,
+   "neso": 2.965
+  },
+  {
+   "settlement_date": "2025-06-29",
+   "model": 2.989,
+   "neso": 2.801
+  },
+  {
+   "settlement_date": "2025-06-30",
+   "model": 2.634,
+   "neso": 2.484
+  },
+  {
+   "settlement_date": "2025-07-01",
+   "model": 3.88,
+   "neso": 2.209
+  },
+  {
+   "settlement_date": "2025-07-02",
+   "model": 2.296,
+   "neso": 5.542
+  },
+  {
+   "settlement_date": "2025-07-03",
+   "model": 3.147,
+   "neso": 4.577
+  },
+  {
+   "settlement_date": "2025-07-04",
+   "model": 3.778,
+   "neso": 3.329
+  },
+  {
+   "settlement_date": "2025-07-05",
+   "model": 6.66,
+   "neso": 3.736
+  },
+  {
+   "settlement_date": "2025-07-06",
+   "model": 2.8,
+   "neso": 2.076
+  },
+  {
+   "settlement_date": "2025-07-07",
+   "model": 3.446,
+   "neso": 2.933
+  },
+  {
+   "settlement_date": "2025-07-08",
+   "model": 2.93,
+   "neso": 2.081
+  },
+  {
+   "settlement_date": "2025-07-09",
+   "model": 2.076,
+   "neso": 2.575
+  },
+  {
+   "settlement_date": "2025-07-10",
+   "model": 2.91,
+   "neso": 1.279
+  },
+  {
+   "settlement_date": "2025-07-11",
+   "model": 2.994,
+   "neso": 1.093
+  },
+  {
+   "settlement_date": "2025-07-12",
+   "model": 3.033,
+   "neso": 3.67
+  },
+  {
+   "settlement_date": "2025-07-13",
+   "model": 2.857,
+   "neso": 3.657
+  },
+  {
+   "settlement_date": "2025-07-14",
+   "model": 4.073,
+   "neso": 3.414
+  },
+  {
+   "settlement_date": "2025-07-15",
+   "model": 4.18,
+   "neso": 3.76
+  },
+  {
+   "settlement_date": "2025-07-16",
+   "model": 1.371,
+   "neso": 1.72
+  },
+  {
+   "settlement_date": "2025-07-17",
+   "model": 2.162,
+   "neso": 1.497
+  },
+  {
+   "settlement_date": "2025-07-18",
+   "model": 2.109,
+   "neso": 1.628
+  },
+  {
+   "settlement_date": "2025-07-19",
+   "model": 2.484,
+   "neso": 2.079
+  },
+  {
+   "settlement_date": "2025-07-20",
+   "model": 4.151,
+   "neso": 2.804
+  },
+  {
+   "settlement_date": "2025-07-21",
+   "model": 2.698,
+   "neso": 2.228
+  },
+  {
+   "settlement_date": "2025-07-22",
+   "model": 2.243,
+   "neso": 1.464
+  },
+  {
+   "settlement_date": "2025-07-23",
+   "model": 3.336,
+   "neso": 1.711
+  },
+  {
+   "settlement_date": "2025-07-24",
+   "model": 2.867,
+   "neso": 1.826
+  },
+  {
+   "settlement_date": "2025-07-25",
+   "model": 4.113,
+   "neso": 3.708
+  },
+  {
+   "settlement_date": "2025-07-26",
+   "model": 2.123,
+   "neso": 1.849
+  },
+  {
+   "settlement_date": "2025-07-27",
+   "model": 5.357,
+   "neso": 2.063
+  },
+  {
+   "settlement_date": "2025-07-28",
+   "model": 2.644,
+   "neso": 2.789
+  },
+  {
+   "settlement_date": "2025-07-29",
+   "model": 1.88,
+   "neso": 2.52
+  },
+  {
+   "settlement_date": "2025-07-30",
+   "model": 2.802,
+   "neso": 2.844
+  },
+  {
+   "settlement_date": "2025-07-31",
+   "model": 2.357,
+   "neso": 2.4
+  },
+  {
+   "settlement_date": "2025-08-01",
+   "model": 2.095,
+   "neso": 2.423
+  },
+  {
+   "settlement_date": "2025-08-02",
+   "model": 4.324,
+   "neso": 2.511
+  },
+  {
+   "settlement_date": "2025-08-03",
+   "model": 4.006,
+   "neso": 5.439
+  },
+  {
+   "settlement_date": "2025-08-04",
+   "model": 2.818,
+   "neso": 2.628
+  },
+  {
+   "settlement_date": "2025-08-05",
+   "model": 3.387,
+   "neso": 4.058
+  },
+  {
+   "settlement_date": "2025-08-06",
+   "model": 3.864,
+   "neso": 2.124
+  },
+  {
+   "settlement_date": "2025-08-07",
+   "model": 3.154,
+   "neso": 1.593
+  },
+  {
+   "settlement_date": "2025-08-08",
+   "model": 2.524,
+   "neso": 2.852
+  },
+  {
+   "settlement_date": "2025-08-09",
+   "model": 2.841,
+   "neso": 2.836
+  },
+  {
+   "settlement_date": "2025-08-10",
+   "model": 2.307,
+   "neso": 2.505
+  },
+  {
+   "settlement_date": "2025-08-11",
+   "model": 2.508,
+   "neso": 2.594
+  },
+  {
+   "settlement_date": "2025-08-12",
+   "model": 2.561,
+   "neso": 1.94
+  },
+  {
+   "settlement_date": "2025-08-13",
+   "model": 3.226,
+   "neso": 2.38
+  },
+  {
+   "settlement_date": "2025-08-14",
+   "model": 2.314,
+   "neso": 2.197
+  },
+  {
+   "settlement_date": "2025-08-15",
+   "model": 2.201,
+   "neso": 2.373
+  },
+  {
+   "settlement_date": "2025-08-16",
+   "model": 2.755,
+   "neso": 2.521
+  },
+  {
+   "settlement_date": "2025-08-17",
+   "model": 1.984,
+   "neso": 3.645
+  },
+  {
+   "settlement_date": "2025-08-18",
+   "model": 5.25,
+   "neso": 2.795
+  },
+  {
+   "settlement_date": "2025-08-19",
+   "model": 1.675,
+   "neso": 1.476
+  },
+  {
+   "settlement_date": "2025-08-20",
+   "model": 4.993,
+   "neso": 4.87
+  },
+  {
+   "settlement_date": "2025-08-21",
+   "model": 3.281,
+   "neso": 2.756
+  },
+  {
+   "settlement_date": "2025-08-22",
+   "model": 4.603,
+   "neso": 2.104
+  },
+  {
+   "settlement_date": "2025-08-23",
+   "model": 2.393,
+   "neso": 2.338
+  },
+  {
+   "settlement_date": "2025-08-24",
+   "model": 2.554,
+   "neso": 1.736
+  },
+  {
+   "settlement_date": "2025-08-25",
+   "model": 3.471,
+   "neso": 2.593
+  },
+  {
+   "settlement_date": "2025-08-26",
+   "model": 4.452,
+   "neso": 1.69
+  },
+  {
+   "settlement_date": "2025-08-27",
+   "model": 3.294,
+   "neso": 1.438
+  },
+  {
+   "settlement_date": "2025-08-28",
+   "model": 2.51,
+   "neso": 2.71
+  },
+  {
+   "settlement_date": "2025-08-29",
+   "model": 2.303,
+   "neso": 2.804
+  },
+  {
+   "settlement_date": "2025-08-30",
+   "model": 2.194,
+   "neso": 3.15
+  },
+  {
+   "settlement_date": "2025-08-31",
+   "model": 4.9,
+   "neso": 4.365
+  },
+  {
+   "settlement_date": "2025-09-01",
+   "model": 3.974,
+   "neso": 2.383
+  },
+  {
+   "settlement_date": "2025-09-02",
+   "model": 2.577,
+   "neso": 2.272
+  },
+  {
+   "settlement_date": "2025-09-03",
+   "model": 4.901,
+   "neso": 3.153
+  },
+  {
+   "settlement_date": "2025-09-04",
+   "model": 3.006,
+   "neso": 2.957
+  },
+  {
+   "settlement_date": "2025-09-05",
+   "model": 3.767,
+   "neso": 2.538
+  },
+  {
+   "settlement_date": "2025-09-06",
+   "model": 3.222,
+   "neso": 3.167
+  },
+  {
+   "settlement_date": "2025-09-07",
+   "model": 4.732,
+   "neso": 5.037
+  },
+  {
+   "settlement_date": "2025-09-08",
+   "model": 4.453,
+   "neso": 3.07
+  },
+  {
+   "settlement_date": "2025-09-09",
+   "model": 3.182,
+   "neso": 2.598
+  },
+  {
+   "settlement_date": "2025-09-10",
+   "model": 2.666,
+   "neso": 2.077
+  },
+  {
+   "settlement_date": "2025-09-11",
+   "model": 2.455,
+   "neso": 3.636
+  },
+  {
+   "settlement_date": "2025-09-12",
+   "model": 4.68,
+   "neso": 4.391
+  },
+  {
+   "settlement_date": "2025-09-13",
+   "model": 4.069,
+   "neso": 1.935
+  },
+  {
+   "settlement_date": "2025-09-14",
+   "model": 3.72,
+   "neso": 3.131
+  },
+  {
+   "settlement_date": "2025-09-15",
+   "model": 4.752,
+   "neso": 3.984
+  },
+  {
+   "settlement_date": "2025-09-16",
+   "model": 2.581,
+   "neso": 2.253
+  },
+  {
+   "settlement_date": "2025-09-17",
+   "model": 1.96,
+   "neso": 2.006
+  },
+  {
+   "settlement_date": "2025-09-18",
+   "model": 1.528,
+   "neso": 3.425
+  },
+  {
+   "settlement_date": "2025-09-19",
+   "model": 2.232,
+   "neso": 2.238
+  },
+  {
+   "settlement_date": "2025-09-20",
+   "model": 2.969,
+   "neso": 2.185
+  },
+  {
+   "settlement_date": "2025-09-21",
+   "model": 4.086,
+   "neso": 4.598
+  },
+  {
+   "settlement_date": "2025-09-22",
+   "model": 2.636,
+   "neso": 4.355
+  },
+  {
+   "settlement_date": "2025-09-23",
+   "model": 3.35,
+   "neso": 3.249
+  },
+  {
+   "settlement_date": "2025-09-24",
+   "model": 1.692,
+   "neso": 2.035
+  },
+  {
+   "settlement_date": "2025-09-25",
+   "model": 2.282,
+   "neso": 2.968
+  },
+  {
+   "settlement_date": "2025-09-26",
+   "model": 3.073,
+   "neso": 2.576
+  },
+  {
+   "settlement_date": "2025-09-27",
+   "model": 2.077,
+   "neso": 2.968
+  },
+  {
+   "settlement_date": "2025-09-28",
+   "model": 2.897,
+   "neso": 3.604
+  },
+  {
+   "settlement_date": "2025-09-29",
+   "model": 2.236,
+   "neso": 3.178
+  },
+  {
+   "settlement_date": "2025-09-30",
+   "model": 3.507,
+   "neso": 2.591
+  },
+  {
+   "settlement_date": "2025-10-01",
+   "model": 2.198,
+   "neso": 2.166
+  },
+  {
+   "settlement_date": "2025-10-02",
+   "model": 1.694,
+   "neso": 3.159
+  },
+  {
+   "settlement_date": "2025-10-03",
+   "model": 2.961,
+   "neso": 2.836
+  },
+  {
+   "settlement_date": "2025-10-04",
+   "model": 3.743,
+   "neso": 5.563
+  },
+  {
+   "settlement_date": "2025-10-05",
+   "model": 2.418,
+   "neso": 2.148
+  },
+  {
+   "settlement_date": "2025-10-06",
+   "model": 6.287,
+   "neso": 3.969
+  },
+  {
+   "settlement_date": "2025-10-07",
+   "model": 2.912,
+   "neso": 2.802
+  },
+  {
+   "settlement_date": "2025-10-08",
+   "model": 1.902,
+   "neso": 2.247
+  },
+  {
+   "settlement_date": "2025-10-09",
+   "model": 2.472,
+   "neso": 2.556
+  },
+  {
+   "settlement_date": "2025-10-10",
+   "model": 2.108,
+   "neso": 3.595
+  },
+  {
+   "settlement_date": "2025-10-11",
+   "model": 1.676,
+   "neso": 1.626
+  },
+  {
+   "settlement_date": "2025-10-12",
+   "model": 4.179,
+   "neso": 4.755
+  },
+  {
+   "settlement_date": "2025-10-13",
+   "model": 1.837,
+   "neso": 1.808
+  },
+  {
+   "settlement_date": "2025-10-14",
+   "model": 3.248,
+   "neso": 1.757
+  },
+  {
+   "settlement_date": "2025-10-15",
+   "model": 3.795,
+   "neso": 2.815
+  },
+  {
+   "settlement_date": "2025-10-16",
+   "model": 2.746,
+   "neso": 2.045
+  },
+  {
+   "settlement_date": "2025-10-17",
+   "model": 3.405,
+   "neso": 1.64
+  },
+  {
+   "settlement_date": "2025-10-18",
+   "model": 2.286,
+   "neso": 3.423
+  },
+  {
+   "settlement_date": "2025-10-19",
+   "model": 2.356,
+   "neso": 3.142
+  },
+  {
+   "settlement_date": "2025-10-20",
+   "model": 1.689,
+   "neso": 2.505
+  },
+  {
+   "settlement_date": "2025-10-21",
+   "model": 2.272,
+   "neso": 1.427
+  },
+  {
+   "settlement_date": "2025-10-22",
+   "model": 1.558,
+   "neso": 2.406
+  },
+  {
+   "settlement_date": "2025-10-23",
+   "model": 2.373,
+   "neso": 1.389
+  },
+  {
+   "settlement_date": "2025-10-24",
+   "model": 4.85,
+   "neso": 3.954
+  },
+  {
+   "settlement_date": "2025-10-25",
+   "model": 3.39,
+   "neso": 3.409
+  },
+  {
+   "settlement_date": "2025-10-26",
+   "model": 3.164,
+   "neso": 3.151
+  },
+  {
+   "settlement_date": "2025-10-27",
+   "model": 2.962,
+   "neso": 2.462
+  },
+  {
+   "settlement_date": "2025-10-28",
+   "model": 3.649,
+   "neso": 3.024
+  },
+  {
+   "settlement_date": "2025-10-29",
+   "model": 2.725,
+   "neso": 1.879
+  },
+  {
+   "settlement_date": "2025-10-30",
+   "model": 2.468,
+   "neso": 1.717
+  },
+  {
+   "settlement_date": "2025-10-31",
+   "model": 3.51,
+   "neso": 2.774
+  },
+  {
+   "settlement_date": "2025-11-01",
+   "model": 4.756,
+   "neso": 2.717
+  },
+  {
+   "settlement_date": "2025-11-02",
+   "model": 3.423,
+   "neso": 3.553
+  },
+  {
+   "settlement_date": "2025-11-03",
+   "model": 1.751,
+   "neso": 2.266
+  },
+  {
+   "settlement_date": "2025-11-04",
+   "model": 4.634,
+   "neso": 2.041
+  },
+  {
+   "settlement_date": "2025-11-05",
+   "model": 3.558,
+   "neso": 2.003
+  },
+  {
+   "settlement_date": "2025-11-06",
+   "model": 4.056,
+   "neso": 1.45
+  },
+  {
+   "settlement_date": "2025-11-07",
+   "model": 2.603,
+   "neso": 2.086
+  },
+  {
+   "settlement_date": "2025-11-08",
+   "model": 2.269,
+   "neso": 1.669
+  },
+  {
+   "settlement_date": "2025-11-09",
+   "model": 2.381,
+   "neso": 1.685
+  },
+  {
+   "settlement_date": "2025-11-10",
+   "model": 2.95,
+   "neso": 1.827
+  },
+  {
+   "settlement_date": "2025-11-11",
+   "model": 1.811,
+   "neso": 2.389
+  },
+  {
+   "settlement_date": "2025-11-12",
+   "model": 2.708,
+   "neso": 1.932
+  },
+  {
+   "settlement_date": "2025-11-13",
+   "model": 4.256,
+   "neso": 2.767
+  },
+  {
+   "settlement_date": "2025-11-14",
+   "model": 2.689,
+   "neso": 1.452
+  },
+  {
+   "settlement_date": "2025-11-15",
+   "model": 5.267,
+   "neso": 2.788
+  },
+  {
+   "settlement_date": "2025-11-16",
+   "model": 1.537,
+   "neso": 1.376
+  },
+  {
+   "settlement_date": "2025-11-17",
+   "model": 2.816,
+   "neso": 2.218
+  },
+  {
+   "settlement_date": "2025-11-18",
+   "model": 1.789,
+   "neso": 1.65
+  },
+  {
+   "settlement_date": "2025-11-19",
+   "model": 1.649,
+   "neso": 1.682
+  },
+  {
+   "settlement_date": "2025-11-20",
+   "model": 2.838,
+   "neso": 2.093
+  },
+  {
+   "settlement_date": "2025-11-21",
+   "model": 2.52,
+   "neso": 1.968
+  },
+  {
+   "settlement_date": "2025-11-22",
+   "model": 1.296,
+   "neso": 1.679
+  },
+  {
+   "settlement_date": "2025-11-23",
+   "model": 3.487,
+   "neso": 1.792
+  },
+  {
+   "settlement_date": "2025-11-24",
+   "model": 1.894,
+   "neso": 1.431
+  },
+  {
+   "settlement_date": "2025-11-25",
+   "model": 2.052,
+   "neso": 2.014
+  },
+  {
+   "settlement_date": "2025-11-26",
+   "model": 1.844,
+   "neso": 2.324
+  },
+  {
+   "settlement_date": "2025-11-27",
+   "model": 1.962,
+   "neso": 3.207
+  },
+  {
+   "settlement_date": "2025-11-28",
+   "model": 3.634,
+   "neso": 2.506
+  },
+  {
+   "settlement_date": "2025-11-29",
+   "model": 1.516,
+   "neso": 2.13
+  },
+  {
+   "settlement_date": "2025-11-30",
+   "model": 1.866,
+   "neso": 2.569
+  },
+  {
+   "settlement_date": "2025-12-01",
+   "model": 1.741,
+   "neso": 1.696
+  },
+  {
+   "settlement_date": "2025-12-02",
+   "model": 2.973,
+   "neso": 1.141
+  },
+  {
+   "settlement_date": "2025-12-03",
+   "model": 2.034,
+   "neso": 1.263
+  },
+  {
+   "settlement_date": "2025-12-04",
+   "model": 3.326,
+   "neso": 1.328
+  },
+  {
+   "settlement_date": "2025-12-05",
+   "model": 1.808,
+   "neso": 1.808
+  },
+  {
+   "settlement_date": "2025-12-06",
+   "model": 2.144,
+   "neso": 2.066
+  },
+  {
+   "settlement_date": "2025-12-07",
+   "model": 2.878,
+   "neso": 2.266
+  },
+  {
+   "settlement_date": "2025-12-08",
+   "model": 1.967,
+   "neso": 2.438
+  },
+  {
+   "settlement_date": "2025-12-09",
+   "model": 1.785,
+   "neso": 1.424
+  },
+  {
+   "settlement_date": "2025-12-10",
+   "model": 1.822,
+   "neso": 1.812
+  },
+  {
+   "settlement_date": "2025-12-11",
+   "model": 1.189,
+   "neso": 1.249
+  },
+  {
+   "settlement_date": "2025-12-12",
+   "model": 3.21,
+   "neso": 4.171
+  },
+  {
+   "settlement_date": "2025-12-13",
+   "model": 2.267,
+   "neso": 2.885
+  },
+  {
+   "settlement_date": "2025-12-14",
+   "model": 1.416,
+   "neso": 2.139
+  },
+  {
+   "settlement_date": "2025-12-15",
+   "model": 1.802,
+   "neso": 0.961
+  },
+  {
+   "settlement_date": "2025-12-16",
+   "model": 2.19,
+   "neso": 1.508
+  },
+  {
+   "settlement_date": "2025-12-17",
+   "model": 1.836,
+   "neso": 1.424
+  },
+  {
+   "settlement_date": "2025-12-18",
+   "model": 1.484,
+   "neso": 3.416
+  },
+  {
+   "settlement_date": "2025-12-19",
+   "model": 1.979,
+   "neso": 1.777
+  },
+  {
+   "settlement_date": "2025-12-20",
+   "model": 1.015,
+   "neso": 1.323
+  },
+  {
+   "settlement_date": "2025-12-21",
+   "model": 1.963,
+   "neso": 1.833
+  },
+  {
+   "settlement_date": "2025-12-22",
+   "model": 4.189,
+   "neso": 2.223
+  },
+  {
+   "settlement_date": "2025-12-23",
+   "model": 3.059,
+   "neso": 2.225
+  },
+  {
+   "settlement_date": "2025-12-24",
+   "model": 4.362,
+   "neso": 2.33
+  },
+  {
+   "settlement_date": "2025-12-25",
+   "model": 9.303,
+   "neso": 2.131
+  },
+  {
+   "settlement_date": "2025-12-26",
+   "model": 5.026,
+   "neso": 2.065
+  },
+  {
+   "settlement_date": "2025-12-27",
+   "model": 3.89,
+   "neso": 5.446
+  },
+  {
+   "settlement_date": "2025-12-28",
+   "model": 3.507,
+   "neso": 3.246
+  },
+  {
+   "settlement_date": "2025-12-29",
+   "model": 1.582,
+   "neso": 1.771
+  },
+  {
+   "settlement_date": "2025-12-30",
+   "model": 1.519,
+   "neso": 1.234
+  },
+  {
+   "settlement_date": "2025-12-31",
+   "model": 1.971,
+   "neso": 3.678
+  },
+  {
+   "settlement_date": "2026-01-01",
+   "model": 1.908,
+   "neso": 3.127
+  },
+  {
+   "settlement_date": "2026-01-02",
+   "model": 2.514,
+   "neso": 3.758
+  },
+  {
+   "settlement_date": "2026-01-03",
+   "model": 2.186,
+   "neso": 3.566
+  },
+  {
+   "settlement_date": "2026-01-04",
+   "model": 3.386,
+   "neso": 2.196
+  },
+  {
+   "settlement_date": "2026-01-05",
+   "model": 4.315,
+   "neso": 1.139
+  },
+  {
+   "settlement_date": "2026-01-06",
+   "model": 4.802,
+   "neso": 2.123
+  },
+  {
+   "settlement_date": "2026-01-07",
+   "model": 2.923,
+   "neso": 1.664
+  },
+  {
+   "settlement_date": "2026-01-08",
+   "model": 3.014,
+   "neso": 3.352
+  },
+  {
+   "settlement_date": "2026-01-09",
+   "model": 3.113,
+   "neso": 1.422
+  },
+  {
+   "settlement_date": "2026-01-10",
+   "model": 2.952,
+   "neso": 2.358
+  },
+  {
+   "settlement_date": "2026-01-11",
+   "model": 1.805,
+   "neso": 1.846
+  },
+  {
+   "settlement_date": "2026-01-12",
+   "model": 2.111,
+   "neso": 2.175
+  },
+  {
+   "settlement_date": "2026-01-13",
+   "model": 2.648,
+   "neso": 1.883
+  },
+  {
+   "settlement_date": "2026-01-14",
+   "model": 1.668,
+   "neso": 1.816
+  },
+  {
+   "settlement_date": "2026-01-15",
+   "model": 0.915,
+   "neso": 1.272
+  },
+  {
+   "settlement_date": "2026-01-16",
+   "model": 2.615,
+   "neso": 2.056
+  },
+  {
+   "settlement_date": "2026-01-17",
+   "model": 3.058,
+   "neso": 2.433
+  },
+  {
+   "settlement_date": "2026-01-18",
+   "model": 3.219,
+   "neso": 1.067
+  },
+  {
+   "settlement_date": "2026-01-19",
+   "model": 1.594,
+   "neso": 1.074
+  },
+  {
+   "settlement_date": "2026-01-20",
+   "model": 1.524,
+   "neso": 2.561
+  },
+  {
+   "settlement_date": "2026-01-21",
+   "model": 1.49,
+   "neso": 3.349
+  },
+  {
+   "settlement_date": "2026-01-22",
+   "model": 1.533,
+   "neso": 2.168
+  },
+  {
+   "settlement_date": "2026-01-23",
+   "model": 1.581,
+   "neso": 1.848
+  },
+  {
+   "settlement_date": "2026-01-24",
+   "model": 1.602,
+   "neso": 1.589
+  },
+  {
+   "settlement_date": "2026-01-25",
+   "model": 1.928,
+   "neso": 1.734
+  },
+  {
+   "settlement_date": "2026-01-26",
+   "model": 1.579,
+   "neso": 1.469
+  },
+  {
+   "settlement_date": "2026-01-27",
+   "model": 2.286,
+   "neso": 2.163
+  },
+  {
+   "settlement_date": "2026-01-28",
+   "model": 1.134,
+   "neso": 1.055
+  },
+  {
+   "settlement_date": "2026-01-29",
+   "model": 1.122,
+   "neso": 2.282
+  },
+  {
+   "settlement_date": "2026-01-30",
+   "model": 2.333,
+   "neso": 2.672
+  },
+  {
+   "settlement_date": "2026-01-31",
+   "model": 1.826,
+   "neso": 1.669
+  },
+  {
+   "settlement_date": "2026-02-01",
+   "model": 1.755,
+   "neso": 1.583
+  },
+  {
+   "settlement_date": "2026-02-02",
+   "model": 2.492,
+   "neso": 2.943
+  },
+  {
+   "settlement_date": "2026-02-03",
+   "model": 3.274,
+   "neso": 3.246
+  },
+  {
+   "settlement_date": "2026-02-04",
+   "model": 2.765,
+   "neso": 2.108
+  },
+  {
+   "settlement_date": "2026-02-05",
+   "model": 2.045,
+   "neso": 2.17
+  },
+  {
+   "settlement_date": "2026-02-06",
+   "model": 2.093,
+   "neso": 1.212
+  },
+  {
+   "settlement_date": "2026-02-07",
+   "model": 3.203,
+   "neso": 2.38
+  },
+  {
+   "settlement_date": "2026-02-08",
+   "model": 2.797,
+   "neso": 1.519
+  },
+  {
+   "settlement_date": "2026-02-09",
+   "model": 1.632,
+   "neso": 1.407
+  },
+  {
+   "settlement_date": "2026-02-10",
+   "model": 1.391,
+   "neso": 1.191
+  },
+  {
+   "settlement_date": "2026-02-11",
+   "model": 1.68,
+   "neso": 2.009
+  },
+  {
+   "settlement_date": "2026-02-12",
+   "model": 1.573,
+   "neso": 1.735
+  },
+  {
+   "settlement_date": "2026-02-13",
+   "model": 2.069,
+   "neso": 1.393
+  },
+  {
+   "settlement_date": "2026-02-14",
+   "model": 1.866,
+   "neso": 3.384
+  },
+  {
+   "settlement_date": "2026-02-15",
+   "model": 3.013,
+   "neso": 3.965
+  },
+  {
+   "settlement_date": "2026-02-16",
+   "model": 1.246,
+   "neso": 2.197
+  },
+  {
+   "settlement_date": "2026-02-17",
+   "model": 1.385,
+   "neso": 2.205
+  },
+  {
+   "settlement_date": "2026-02-18",
+   "model": 1.943,
+   "neso": 1.735
+  },
+  {
+   "settlement_date": "2026-02-19",
+   "model": 2.208,
+   "neso": 1.983
+  },
+  {
+   "settlement_date": "2026-02-20",
+   "model": 1.779,
+   "neso": 1.549
+  },
+  {
+   "settlement_date": "2026-02-21",
+   "model": 2.306,
+   "neso": 1.94
+  },
+  {
+   "settlement_date": "2026-02-22",
+   "model": 3.541,
+   "neso": 2.619
+  },
+  {
+   "settlement_date": "2026-02-23",
+   "model": 2.124,
+   "neso": 3.052
+  },
+  {
+   "settlement_date": "2026-02-24",
+   "model": 2.93,
+   "neso": 3.371
+  },
+  {
+   "settlement_date": "2026-02-25",
+   "model": 2.68,
+   "neso": 3.149
+  },
+  {
+   "settlement_date": "2026-02-26",
+   "model": 2.919,
+   "neso": 4.554
+  },
+  {
+   "settlement_date": "2026-02-27",
+   "model": 1.8,
+   "neso": 3.358
+  },
+  {
+   "settlement_date": "2026-02-28",
+   "model": 3.503,
+   "neso": 2.856
+  },
+  {
+   "settlement_date": "2026-03-01",
+   "model": 2.525,
+   "neso": 1.765
+  },
+  {
+   "settlement_date": "2026-03-02",
+   "model": 2.936,
+   "neso": 3.016
+  },
+  {
+   "settlement_date": "2026-03-03",
+   "model": 2.725,
+   "neso": 2.512
+  },
+  {
+   "settlement_date": "2026-03-04",
+   "model": 3.177,
+   "neso": 1.686
+  },
+  {
+   "settlement_date": "2026-03-05",
+   "model": 2.931,
+   "neso": 3.389
+  },
+  {
+   "settlement_date": "2026-03-06",
+   "model": 3.831,
+   "neso": 4.603
+  },
+  {
+   "settlement_date": "2026-03-07",
+   "model": 5.996,
+   "neso": 4.443
+  },
+  {
+   "settlement_date": "2026-03-08",
+   "model": 3.553,
+   "neso": 4.404
+  },
+  {
+   "settlement_date": "2026-03-09",
+   "model": 4.602,
+   "neso": 2.793
+  },
+  {
+   "settlement_date": "2026-03-10",
+   "model": 1.446,
+   "neso": 2.495
+  },
+  {
+   "settlement_date": "2026-03-11",
+   "model": 3.513,
+   "neso": 3.999
+  },
+  {
+   "settlement_date": "2026-03-12",
+   "model": 2.385,
+   "neso": 3.665
+  },
+  {
+   "settlement_date": "2026-03-13",
+   "model": 2.262,
+   "neso": 2.093
+  },
+  {
+   "settlement_date": "2026-03-14",
+   "model": 4.485,
+   "neso": 5.382
+  },
+  {
+   "settlement_date": "2026-03-15",
+   "model": 4.872,
+   "neso": 5.514
+  },
+  {
+   "settlement_date": "2026-03-16",
+   "model": 3.887,
+   "neso": 5.176
+  },
+  {
+   "settlement_date": "2026-03-17",
+   "model": 1.428,
+   "neso": 2.8
+  },
+  {
+   "settlement_date": "2026-03-18",
+   "model": 2.177,
+   "neso": 1.771
+  },
+  {
+   "settlement_date": "2026-03-19",
+   "model": 2.117,
+   "neso": 3.99
+  },
+  {
+   "settlement_date": "2026-03-20",
+   "model": 5.25,
+   "neso": 4.922
+  },
+  {
+   "settlement_date": "2026-03-21",
+   "model": 4.694,
+   "neso": 2.287
+  },
+  {
+   "settlement_date": "2026-03-22",
+   "model": 3.935,
+   "neso": 3.646
+  },
+  {
+   "settlement_date": "2026-03-23",
+   "model": 2.93,
+   "neso": 3.442
+  },
+  {
+   "settlement_date": "2026-03-24",
+   "model": 2.416,
+   "neso": 2.698
+  },
+  {
+   "settlement_date": "2026-03-25",
+   "model": 3.614,
+   "neso": 3.189
+  },
+  {
+   "settlement_date": "2026-03-26",
+   "model": 2.421,
+   "neso": 3.46
+  },
+  {
+   "settlement_date": "2026-03-27",
+   "model": 3.211,
+   "neso": 2.53
+  },
+  {
+   "settlement_date": "2026-03-28",
+   "model": 2.036,
+   "neso": 4.733
+  },
+  {
+   "settlement_date": "2026-03-29",
+   "model": 6.242,
+   "neso": 7.568
+  },
+  {
+   "settlement_date": "2026-03-30",
+   "model": 3.082,
+   "neso": 4.642
+  },
+  {
+   "settlement_date": "2026-03-31",
+   "model": 9.124,
+   "neso": 2.922
+  },
+  {
+   "settlement_date": "2026-04-01",
+   "model": 3.517,
+   "neso": 4.439
+  },
+  {
+   "settlement_date": "2026-04-02",
+   "model": 3.549,
+   "neso": 2.683
+  },
+  {
+   "settlement_date": "2026-04-03",
+   "model": 3.607,
+   "neso": 4.624
+  },
+  {
+   "settlement_date": "2026-04-04",
+   "model": 3.714,
+   "neso": 4.445
+  },
+  {
+   "settlement_date": "2026-04-05",
+   "model": 8.459,
+   "neso": 2.721
+  },
+  {
+   "settlement_date": "2026-04-06",
+   "model": 3.289,
+   "neso": 5.572
+  },
+  {
+   "settlement_date": "2026-04-07",
+   "model": 5.816,
+   "neso": 2.301
+  },
+  {
+   "settlement_date": "2026-04-08",
+   "model": 3.039,
+   "neso": 3.287
+  },
+  {
+   "settlement_date": "2026-04-09",
+   "model": 4.278,
+   "neso": 5.241
+  },
+  {
+   "settlement_date": "2026-04-10",
+   "model": 4.308,
+   "neso": 2.413
+  },
+  {
+   "settlement_date": "2026-04-11",
+   "model": 3.416,
+   "neso": 4.361
+  },
+  {
+   "settlement_date": "2026-04-12",
+   "model": 5.783,
+   "neso": 2.794
+  },
+  {
+   "settlement_date": "2026-04-13",
+   "model": 4.513,
+   "neso": 3.1
+  },
+  {
+   "settlement_date": "2026-04-14",
+   "model": 2.683,
+   "neso": 2.902
+  },
+  {
+   "settlement_date": "2026-04-15",
+   "model": 4.572,
+   "neso": 1.953
+  },
+  {
+   "settlement_date": "2026-04-16",
+   "model": 4.543,
+   "neso": 2.535
+  },
+  {
+   "settlement_date": "2026-04-17",
+   "model": 3.599,
+   "neso": 2.72
+  },
+  {
+   "settlement_date": "2026-04-18",
+   "model": 3.648,
+   "neso": 5.753
+  },
+  {
+   "settlement_date": "2026-04-19",
+   "model": 1.936,
+   "neso": 3.765
+  },
+  {
+   "settlement_date": "2026-04-20",
+   "model": 2.959,
+   "neso": 3.645
+  },
+  {
+   "settlement_date": "2026-04-21",
+   "model": 3.934,
+   "neso": 2.287
+  },
+  {
+   "settlement_date": "2026-04-22",
+   "model": 2.742,
+   "neso": 2.349
+  },
+  {
+   "settlement_date": "2026-04-23",
+   "model": 3.44,
+   "neso": 2.067
+  },
+  {
+   "settlement_date": "2026-04-24",
+   "model": 3.211,
+   "neso": 2.651
+  },
+  {
+   "settlement_date": "2026-04-25",
+   "model": 2.492,
+   "neso": 2.652
+  },
+  {
+   "settlement_date": "2026-04-26",
+   "model": 2.982,
+   "neso": 4.653
+  },
+  {
+   "settlement_date": "2026-04-27",
+   "model": 3.227,
+   "neso": 3.439
+  },
+  {
+   "settlement_date": "2026-04-28",
+   "model": 2.866,
+   "neso": 2.928
+  },
+  {
+   "settlement_date": "2026-04-29",
+   "model": 4.235,
+   "neso": 2.624
+  },
+  {
+   "settlement_date": "2026-04-30",
+   "model": 3.899,
+   "neso": 1.844
+  },
+  {
+   "settlement_date": "2026-05-01",
+   "model": 2.81,
+   "neso": 2.882
+  },
+  {
+   "settlement_date": "2026-05-02",
+   "model": 2.484,
+   "neso": 4.18
+  },
+  {
+   "settlement_date": "2026-05-03",
+   "model": 2.256,
+   "neso": 3.53
+  },
+  {
+   "settlement_date": "2026-05-04",
+   "model": 5.673,
+   "neso": 2.089
+  },
+  {
+   "settlement_date": "2026-05-05",
+   "model": 2.117,
+   "neso": 2.247
+  },
+  {
+   "settlement_date": "2026-05-06",
+   "model": 2.439,
+   "neso": 2.83
+  },
+  {
+   "settlement_date": "2026-05-07",
+   "model": 4.426,
+   "neso": 1.943
+  },
+  {
+   "settlement_date": "2026-05-08",
+   "model": 2.801,
+   "neso": 3.179
+  },
+  {
+   "settlement_date": "2026-05-09",
+   "model": 3.449,
+   "neso": 2.583
+  },
+  {
+   "settlement_date": "2026-05-10",
+   "model": 3.125,
+   "neso": 3.957
+  },
+  {
+   "settlement_date": "2026-05-11",
+   "model": 4.82,
+   "neso": 3.027
+  },
+  {
+   "settlement_date": "2026-05-12",
+   "model": 3.109,
+   "neso": 2.392
+  },
+  {
+   "settlement_date": "2026-05-13",
+   "model": 3.732,
+   "neso": 1.903
+  },
+  {
+   "settlement_date": "2026-05-14",
+   "model": 3.169,
+   "neso": 2.177
+  },
+  {
+   "settlement_date": "2026-05-15",
+   "model": 2.911,
+   "neso": 2.604
+  },
+  {
+   "settlement_date": "2026-05-16",
+   "model": 2.548,
+   "neso": 3.322
+  },
+  {
+   "settlement_date": "2026-05-17",
+   "model": 3.35,
+   "neso": 3.367
+  },
+  {
+   "settlement_date": "2026-05-18",
+   "model": 2.481,
+   "neso": 1.962
+  },
+  {
+   "settlement_date": "2026-05-19",
+   "model": 3.593,
+   "neso": 3.786
+  },
+  {
+   "settlement_date": "2026-05-20",
+   "model": 6.431,
+   "neso": 4.352
+  },
+  {
+   "settlement_date": "2026-05-21",
+   "model": 2.146,
+   "neso": 3.795
+  },
+  {
+   "settlement_date": "2026-05-22",
+   "model": 2.307,
+   "neso": 2.337
+  },
+  {
+   "settlement_date": "2026-05-23",
+   "model": 4.548,
+   "neso": 3.827
+  },
+  {
+   "settlement_date": "2026-05-24",
+   "model": 3.334,
+   "neso": 3.994
+  },
+  {
+   "settlement_date": "2026-05-25",
+   "model": 5.543,
+   "neso": 4.242
+  },
+  {
+   "settlement_date": "2026-05-26",
+   "model": 2.565,
+   "neso": 4.222
+  },
+  {
+   "settlement_date": "2026-05-27",
+   "model": 3.498,
+   "neso": 5.374
+  },
+  {
+   "settlement_date": "2026-05-28",
+   "model": 4.792,
+   "neso": 3.216
+  },
+  {
+   "settlement_date": "2026-05-29",
+   "model": 4.598,
+   "neso": 5.892
+  },
+  {
+   "settlement_date": "2026-05-30",
+   "model": 4.782,
+   "neso": 4.741
+  },
+  {
+   "settlement_date": "2026-05-31",
+   "model": 6.483,
+   "neso": 5.146
+  },
+  {
+   "settlement_date": "2026-06-01",
+   "model": 2.902,
+   "neso": 3.794
+  },
+  {
+   "settlement_date": "2026-06-02",
+   "model": 3.109,
+   "neso": 3.962
+  },
+  {
+   "settlement_date": "2026-06-03",
+   "model": 2.427,
+   "neso": 4.344
+  },
+  {
+   "settlement_date": "2026-06-04",
+   "model": 3.207,
+   "neso": 3.265
+  },
+  {
+   "settlement_date": "2026-06-05",
+   "model": 5.597,
+   "neso": 5.048
+  },
+  {
+   "settlement_date": "2026-06-06",
+   "model": 2.262,
+   "neso": 3.494
+  },
+  {
+   "settlement_date": "2026-06-07",
+   "model": 5.203,
+   "neso": 4.705
+  },
+  {
+   "settlement_date": "2026-06-08",
+   "model": 3.347,
+   "neso": 5.236
+  },
+  {
+   "settlement_date": "2026-06-09",
+   "model": 7.647,
+   "neso": 4.408
+  },
+  {
+   "settlement_date": "2026-06-10",
+   "model": 4.963,
+   "neso": 4.466
+  },
+  {
+   "settlement_date": "2026-06-11",
+   "model": 1.988,
+   "neso": 5.187
+  },
+  {
+   "settlement_date": "2026-06-12",
+   "model": 5.068,
+   "neso": 4.437
+  },
+  {
+   "settlement_date": "2026-06-13",
+   "model": 4.592,
+   "neso": 7.315
+  },
+  {
+   "settlement_date": "2026-06-14",
+   "model": 2.764,
+   "neso": 4.969
+  },
+  {
+   "settlement_date": "2026-06-15",
+   "model": 2.681,
+   "neso": 4.867
+  },
+  {
+   "settlement_date": "2026-06-16",
+   "model": 2.869,
+   "neso": 3.454
+  },
+  {
+   "settlement_date": "2026-06-17",
+   "model": 2.578,
+   "neso": 4.139
+  },
+  {
+   "settlement_date": "2026-06-18",
+   "model": 2.549,
+   "neso": 3.837
+  },
+  {
+   "settlement_date": "2026-06-19",
+   "model": 1.755,
+   "neso": 3.497
+  },
+  {
+   "settlement_date": "2026-06-20",
+   "model": 3.124,
+   "neso": 2.322
+  },
+  {
+   "settlement_date": "2026-06-21",
+   "model": 2.591,
+   "neso": 2.441
+  },
+  {
+   "settlement_date": "2026-06-22",
+   "model": 3.582,
+   "neso": 2.342
+  },
+  {
+   "settlement_date": "2026-06-23",
+   "model": 4.266,
+   "neso": 2.783
+  },
+  {
+   "settlement_date": "2026-06-24",
+   "model": 6.871,
+   "neso": 4.582
+  },
+  {
+   "settlement_date": "2026-06-25",
+   "model": 5.049,
+   "neso": 2.843
+  },
+  {
+   "settlement_date": "2026-06-26",
+   "model": 5.108,
+   "neso": 1.916
+  },
+  {
+   "settlement_date": "2026-06-27",
+   "model": 1.908,
+   "neso": 8.614
+  },
+  {
+   "settlement_date": "2026-06-28",
+   "model": 10.248,
+   "neso": 8.036
+  },
+  {
+   "settlement_date": "2026-06-29",
+   "model": 8.22,
+   "neso": 3.748
+  },
+  {
+   "settlement_date": "2026-06-30",
+   "model": 7.861,
+   "neso": 5.383
+  },
+  {
+   "settlement_date": "2026-07-01",
+   "model": 8.502,
+   "neso": 5.697
+  },
+  {
+   "settlement_date": "2026-07-02",
+   "model": 9.935,
+   "neso": 3.742
+  },
+  {
+   "settlement_date": "2026-07-03",
+   "model": 8.434,
+   "neso": 3.369
+  },
+  {
+   "settlement_date": "2026-07-04",
+   "model": 5.676,
+   "neso": 2.791
+  },
+  {
+   "settlement_date": "2026-07-05",
+   "model": 3.682,
+   "neso": 6.459
+  },
+  {
+   "settlement_date": "2026-07-06",
+   "model": 4.101,
+   "neso": 4.462
+  },
+  {
+   "settlement_date": "2026-07-07",
+   "model": 3.841,
+   "neso": 2.075
+  },
+  {
+   "settlement_date": "2026-07-08",
+   "model": 3.65,
+   "neso": 3.478
+  },
+  {
+   "settlement_date": "2026-07-09",
+   "model": 3.116,
+   "neso": 1.993
+  },
+  {
+   "settlement_date": "2026-07-10",
+   "model": 2.716,
+   "neso": 2.086
+  },
+  {
+   "settlement_date": "2026-07-11",
+   "model": 4.058,
+   "neso": 3.705
+  },
+  {
+   "settlement_date": "2026-07-12",
+   "model": 3.023,
+   "neso": 7.066
+  },
+  {
+   "settlement_date": "2026-07-13",
+   "model": 3.46,
+   "neso": 3.172
+  },
+  {
+   "settlement_date": "2026-07-14",
+   "model": 3.75,
+   "neso": 4.003
+  },
+  {
+   "settlement_date": "2026-07-15",
+   "model": 4.742,
+   "neso": 4.04
+  },
+  {
+   "settlement_date": "2026-07-16",
+   "model": 3.444,
+   "neso": 2.125
+  },
+  {
+   "settlement_date": "2026-07-17",
+   "model": 4.077,
+   "neso": 3.02
+  },
+  {
+   "settlement_date": "2026-07-18",
+   "model": 3.716,
+   "neso": 1.738
+  },
+  {
+   "settlement_date": "2026-07-19",
+   "model": 6.788,
+   "neso": 4.954
+  },
+  {
+   "settlement_date": "2026-07-20",
+   "model": 8.487,
+   "neso": 4.918
+  },
+  {
+   "settlement_date": "2026-07-21",
+   "model": 2.295,
+   "neso": 3.417
+  },
+  {
+   "settlement_date": "2026-07-22",
+   "model": 3.309,
+   "neso": 7.678
+  },
+  {
+   "settlement_date": "2026-07-23",
+   "model": 5.284,
+   "neso": 2.181
+  },
+  {
+   "settlement_date": "2026-07-24",
+   "model": 7.88,
+   "neso": 3.857
+  },
+  {
+   "settlement_date": "2026-07-25",
+   "model": 5.834,
+   "neso": 6.715
+  },
+  {
+   "settlement_date": "2026-07-26",
+   "model": 4.277,
+   "neso": 2.805
+  },
+  {
+   "settlement_date": "2026-07-27",
+   "model": 4.829,
+   "neso": 3.068
+  },
+  {
+   "settlement_date": "2026-07-28",
+   "model": 3.513,
+   "neso": 2.971
+  },
+  {
+   "settlement_date": "2026-07-29",
+   "model": 3.643,
+   "neso": 3.946
+  },
+  {
+   "settlement_date": "2026-07-30",
+   "model": 4.964,
+   "neso": 3.099
+  },
+  {
+   "settlement_date": "2026-07-31",
+   "model": 5.992,
+   "neso": 5.339
+  },
+  {
+   "settlement_date": "2026-08-01",
+   "model": 6.666,
+   "neso": 6.189
+  },
+  {
+   "settlement_date": "2026-08-02",
+   "model": 2.992,
+   "neso": 2.132
+  },
+  {
+   "settlement_date": "2026-08-03",
+   "model": 2.206,
+   "neso": 2.29
+  },
+  {
+   "settlement_date": "2026-08-04",
+   "model": 2.221,
+   "neso": 3.723
+  },
+  {
+   "settlement_date": "2026-08-05",
+   "model": 7.986,
+   "neso": 3.215
+  },
+  {
+   "settlement_date": "2026-08-06",
+   "model": 4.314,
+   "neso": 1.805
+  },
+  {
+   "settlement_date": "2026-08-07",
+   "model": 11.642,
+   "neso": 6.917
+  },
+  {
+   "settlement_date": "2026-08-08",
+   "model": 2.562,
+   "neso": 2.228
+  },
+  {
+   "settlement_date": "2026-08-09",
+   "model": 2.163,
+   "neso": 1.585
+  },
+  {
+   "settlement_date": "2026-08-10",
+   "model": 3.614,
+   "neso": 4.506
+  },
+  {
+   "settlement_date": "2026-08-11",
+   "model": 4.467,
+   "neso": 3.101
+  },
+  {
+   "settlement_date": "2026-08-12",
+   "model": 2.648,
+   "neso": 3.638
+  },
+  {
+   "settlement_date": "2026-08-13",
+   "model": 5.248,
+   "neso": 1.663
+  },
+  {
+   "settlement_date": "2026-08-14",
+   "model": 2.767,
+   "neso": 3.387
+  },
+  {
+   "settlement_date": "2026-08-15",
+   "model": 6.134,
+   "neso": 1.952
+  },
+  {
+   "settlement_date": "2026-08-16",
+   "model": 3.914,
+   "neso": 1.869
+  },
+  {
+   "settlement_date": "2026-08-17",
+   "model": 3.585,
+   "neso": 1.669
+  },
+  {
+   "settlement_date": "2026-08-18",
+   "model": 2.367,
+   "neso": 1.837
+  },
+  {
+   "settlement_date": "2026-08-19",
+   "model": 4.152,
+   "neso": 3.023
+  },
+  {
+   "settlement_date": "2026-08-20",
+   "model": 5.395,
+   "neso": 2.454
+  },
+  {
+   "settlement_date": "2026-08-21",
+   "model": 6.121,
+   "neso": 2.427
+  },
+  {
+   "settlement_date": "2026-08-22",
+   "model": 4.494,
+   "neso": 2.531
+  },
+  {
+   "settlement_date": "2026-08-23",
+   "model": 3.954,
+   "neso": 3.792
+  },
+  {
+   "settlement_date": "2026-08-24",
+   "model": 3.828,
+   "neso": 4.329
+  },
+  {
+   "settlement_date": "2026-08-25",
+   "model": 2.378,
+   "neso": 3.352
+  },
+  {
+   "settlement_date": "2026-08-26",
+   "model": 2.802,
+   "neso": 1.491
+  },
+  {
+   "settlement_date": "2026-08-27",
+   "model": 3.039,
+   "neso": 4.991
+  },
+  {
+   "settlement_date": "2026-08-28",
+   "model": 4.621,
+   "neso": 2.897
+  },
+  {
+   "settlement_date": "2026-08-29",
+   "model": 2.397,
+   "neso": 3.427
+  },
+  {
+   "settlement_date": "2026-08-30",
+   "model": 2.23,
+   "neso": 3.154
+  },
+  {
+   "settlement_date": "2026-08-31",
+   "model": 2.599,
+   "neso": 3.98
+  },
+  {
+   "settlement_date": "2026-09-01",
+   "model": 4.149,
+   "neso": 5.988
+  },
+  {
+   "settlement_date": "2026-09-02",
+   "model": 3.366,
+   "neso": 4.023
+  },
+  {
+   "settlement_date": "2026-09-03",
+   "model": 2.629,
+   "neso": 2.093
+  },
+  {
+   "settlement_date": "2026-09-04",
+   "model": 1.843,
+   "neso": 1.779
+  },
+  {
+   "settlement_date": "2026-09-05",
+   "model": 6.947,
+   "neso": 4.328
+  },
+  {
+   "settlement_date": "2026-09-06",
+   "model": 6.116,
+   "neso": 2.496
+  },
+  {
+   "settlement_date": "2026-09-07",
+   "model": 2.128,
+   "neso": 2.721
+  },
+  {
+   "settlement_date": "2026-09-08",
+   "model": 3.264,
+   "neso": 5.163
+  },
+  {
+   "settlement_date": "2026-09-09",
+   "model": 2.771,
+   "neso": 2.312
+  },
+  {
+   "settlement_date": "2026-09-10",
+   "model": 7.239,
+   "neso": 2.813
+  },
+  {
+   "settlement_date": "2026-09-11",
+   "model": 2.951,
+   "neso": 2.515
+  },
+  {
+   "settlement_date": "2026-09-12",
+   "model": 4.124,
+   "neso": 3.02
+  },
+  {
+   "settlement_date": "2026-09-13",
+   "model": 2.442,
+   "neso": 1.923
+  },
+  {
+   "settlement_date": "2026-09-14",
+   "model": 2.556,
+   "neso": 1.934
+  },
+  {
+   "settlement_date": "2026-09-15",
+   "model": 7.315,
+   "neso": 5.633
+  },
+  {
+   "settlement_date": "2026-09-16",
+   "model": 5.322,
+   "neso": 3.647
+  },
+  {
+   "settlement_date": "2026-09-17",
+   "model": 5.984,
+   "neso": 5.467
+  },
+  {
+   "settlement_date": "2026-09-18",
+   "model": 2.893,
+   "neso": 2.707
+  },
+  {
+   "settlement_date": "2026-09-19",
+   "model": 3.843,
+   "neso": 1.981
+  },
+  {
+   "settlement_date": "2026-09-20",
+   "model": 5.337,
+   "neso": 5.852
+  },
+  {
+   "settlement_date": "2026-09-21",
+   "model": 4.099,
+   "neso": 1.93
+  },
+  {
+   "settlement_date": "2026-09-22",
+   "model": 7.302,
+   "neso": 3.75
+  },
+  {
+   "settlement_date": "2026-09-23",
+   "model": 4.431,
+   "neso": 4.2
+  },
+  {
+   "settlement_date": "2026-09-24",
+   "model": 1.54,
+   "neso": 2.73
+  },
+  {
+   "settlement_date": "2026-09-25",
+   "model": 2.787,
+   "neso": 2.239
+  },
+  {
+   "settlement_date": "2026-09-26",
+   "model": 3.669,
+   "neso": 2.755
+  },
+  {
+   "settlement_date": "2026-09-27",
+   "model": 2.588,
+   "neso": 2.692
+  },
+  {
+   "settlement_date": "2026-09-28",
+   "model": 2.929,
+   "neso": 1.339
+  },
+  {
+   "settlement_date": "2026-09-29",
+   "model": 2.81,
+   "neso": 2.895
+  },
+  {
+   "settlement_date": "2026-09-30",
+   "model": 2.917,
+   "neso": 2.852
+  },
+  {
+   "settlement_date": "2026-10-01",
+   "model": 6.106,
+   "neso": 6.937
+  },
+  {
+   "settlement_date": "2026-10-02",
+   "model": 6.494,
+   "neso": 5.219
+  },
+  {
+   "settlement_date": "2026-10-03",
+   "model": 4.275,
+   "neso": 1.535
+  },
+  {
+   "settlement_date": "2026-10-04",
+   "model": 4.992,
+   "neso": 3.122
+  },
+  {
+   "settlement_date": "2026-10-05",
+   "model": 4.626,
+   "neso": 2.895
+  },
+  {
+   "settlement_date": "2026-10-06",
+   "model": 3.029,
+   "neso": 2.243
+  },
+  {
+   "settlement_date": "2026-10-07",
+   "model": 2.429,
+   "neso": 2.2
+  },
+  {
+   "settlement_date": "2026-10-08",
+   "model": 4.865,
+   "neso": 3.565
+  },
+  {
+   "settlement_date": "2026-10-09",
+   "model": 3.667,
+   "neso": 2.763
+  },
+  {
+   "settlement_date": "2026-10-10",
+   "model": 4.742,
+   "neso": 3.35
+  },
+  {
+   "settlement_date": "2026-10-11",
+   "model": 2.44,
+   "neso": 2.698
+  },
+  {
+   "settlement_date": "2026-10-12",
+   "model": 3.735,
+   "neso": 2.277
+  },
+  {
+   "settlement_date": "2026-10-13",
+   "model": 5.999,
+   "neso": 4.461
+  },
+  {
+   "settlement_date": "2026-10-14",
+   "model": 3.618,
+   "neso": 1.771
+  },
+  {
+   "settlement_date": "2026-10-15",
+   "model": 2.882,
+   "neso": 2.26
+  },
+  {
+   "settlement_date": "2026-10-16",
+   "model": 4.297,
+   "neso": 3.118
+  },
+  {
+   "settlement_date": "2026-10-17",
+   "model": 2.528,
+   "neso": 3.241
+  },
+  {
+   "settlement_date": "2026-10-18",
+   "model": 3.674,
+   "neso": 3.368
+  },
+  {
+   "settlement_date": "2026-10-19",
+   "model": 1.826,
+   "neso": 2.544
+  },
+  {
+   "settlement_date": "2026-10-20",
+   "model": 2.146,
+   "neso": 1.352
+  },
+  {
+   "settlement_date": "2026-10-21",
+   "model": 2.606,
+   "neso": 2.118
+  },
+  {
+   "settlement_date": "2026-10-22",
+   "model": 1.999,
+   "neso": 1.675
+  },
+  {
+   "settlement_date": "2026-10-23",
+   "model": 2.202,
+   "neso": 1.949
+  },
+  {
+   "settlement_date": "2026-10-24",
+   "model": 5.631,
+   "neso": 2.893
+  },
+  {
+   "settlement_date": "2026-10-25",
+   "model": 5.692,
+   "neso": 1.712
+  },
+  {
+   "settlement_date": "2026-10-26",
+   "model": 1.496,
+   "neso": 3.137
+  },
+  {
+   "settlement_date": "2026-10-27",
+   "model": 3.054,
+   "neso": 3.736
+  },
+  {
+   "settlement_date": "2026-10-28",
+   "model": 3.012,
+   "neso": 3.291
+  },
+  {
+   "settlement_date": "2026-10-29",
+   "model": 2.286,
+   "neso": 2.512
+  },
+  {
+   "settlement_date": "2026-10-30",
+   "model": 3.066,
+   "neso": 3.257
+  },
+  {
+   "settlement_date": "2026-10-31",
+   "model": 3.669,
+   "neso": 2.947
+  },
+  {
+   "settlement_date": "2026-11-01",
+   "model": 3.904,
+   "neso": 2.889
+  },
+  {
+   "settlement_date": "2026-11-02",
+   "model": 1.531,
+   "neso": 1.627
+  },
+  {
+   "settlement_date": "2026-11-03",
+   "model": 2.675,
+   "neso": 1.542
+  },
+  {
+   "settlement_date": "2026-11-04",
+   "model": 2.891,
+   "neso": 2.498
+  },
+  {
+   "settlement_date": "2026-11-05",
+   "model": 3.283,
+   "neso": 3.06
+  },
+  {
+   "settlement_date": "2026-11-06",
+   "model": 1.819,
+   "neso": 1.813
+  },
+  {
+   "settlement_date": "2026-11-07",
+   "model": 1.693,
+   "neso": 1.039
+  },
+  {
+   "settlement_date": "2026-11-08",
+   "model": 5.231,
+   "neso": 1.355
+  },
+  {
+   "settlement_date": "2026-11-09",
+   "model": 2.331,
+   "neso": 1.715
+  },
+  {
+   "settlement_date": "2026-11-10",
+   "model": 1.922,
+   "neso": 1.895
+  },
+  {
+   "settlement_date": "2026-11-11",
+   "model": 1.843,
+   "neso": 1.313
+  },
+  {
+   "settlement_date": "2026-11-12",
+   "model": 1.482,
+   "neso": 3.51
+  },
+  {
+   "settlement_date": "2026-11-13",
+   "model": 2.569,
+   "neso": 2.671
+  },
+  {
+   "settlement_date": "2026-11-14",
+   "model": 1.651,
+   "neso": 1.841
+  },
+  {
+   "settlement_date": "2026-11-15",
+   "model": 2.013,
+   "neso": 5.585
+  },
+  {
+   "settlement_date": "2026-11-16",
+   "model": 1.58,
+   "neso": 2.728
+  },
+  {
+   "settlement_date": "2026-11-17",
+   "model": 2.068,
+   "neso": 1.505
+  },
+  {
+   "settlement_date": "2026-11-18",
+   "model": 2.344,
+   "neso": 2.165
+  },
+  {
+   "settlement_date": "2026-11-19",
+   "model": 2.771,
+   "neso": 2.163
+  },
+  {
+   "settlement_date": "2026-11-20",
+   "model": 2.858,
+   "neso": 1.634
+  },
+  {
+   "settlement_date": "2026-11-21",
+   "model": 2.245,
+   "neso": 1.989
+  },
+  {
+   "settlement_date": "2026-11-22",
+   "model": 3.082,
+   "neso": 2.286
+  },
+  {
+   "settlement_date": "2026-11-23",
+   "model": 1.197,
+   "neso": 2.597
+  },
+  {
+   "settlement_date": "2026-11-24",
+   "model": 1.137,
+   "neso": 2.33
+  },
+  {
+   "settlement_date": "2026-11-25",
+   "model": 2.062,
+   "neso": 1.147
+  },
+  {
+   "settlement_date": "2026-11-26",
+   "model": 1.591,
+   "neso": 1.428
+  },
+  {
+   "settlement_date": "2026-11-27",
+   "model": 1.539,
+   "neso": 1.474
+  },
+  {
+   "settlement_date": "2026-11-28",
+   "model": 2.786,
+   "neso": 1.77
+  },
+  {
+   "settlement_date": "2026-11-29",
+   "model": 1.882,
+   "neso": 2.446
+  },
+  {
+   "settlement_date": "2026-11-30",
+   "model": 1.409,
+   "neso": 1.263
+  },
+  {
+   "settlement_date": "2026-12-01",
+   "model": 2.123,
+   "neso": 1.252
+  },
+  {
+   "settlement_date": "2026-12-02",
+   "model": 3.074,
+   "neso": 1.946
+  },
+  {
+   "settlement_date": "2026-12-03",
+   "model": 1.454,
+   "neso": 1.582
+  },
+  {
+   "settlement_date": "2026-12-04",
+   "model": 1.639,
+   "neso": 1.86
+  },
+  {
+   "settlement_date": "2026-12-05",
+   "model": 3.334,
+   "neso": 2.016
+  }
+ ],
+ "monthly": [
+  {
+   "month": "2025-01",
+   "model": 2.415,
+   "neso": 2.191,
+   "naive": 11.118
+  },
+  {
+   "month": "2025-02",
+   "model": 2.438,
+   "neso": 2.406,
+   "naive": 8.571
+  },
+  {
+   "month": "2025-03",
+   "model": 2.685,
+   "neso": 3.255,
+   "naive": 11.496
+  },
+  {
+   "month": "2025-04",
+   "model": 2.926,
+   "neso": 2.979,
+   "naive": 8.1
+  },
+  {
+   "month": "2025-05",
+   "model": 3.681,
+   "neso": 3.279,
+   "naive": 7.743
+  },
+  {
+   "month": "2025-06",
+   "model": 3.352,
+   "neso": 2.876,
+   "naive": 7.762
+  },
+  {
+   "month": "2025-07",
+   "model": 3.089,
+   "neso": 2.615,
+   "naive": 7.482
+  },
+  {
+   "month": "2025-08",
+   "model": 3.121,
+   "neso": 2.692,
+   "naive": 8.46
+  },
+  {
+   "month": "2025-09",
+   "model": 3.175,
+   "neso": 3.019,
+   "naive": 7.601
+  },
+  {
+   "month": "2025-10",
+   "model": 2.866,
+   "neso": 2.714,
+   "naive": 7.654
+  },
+  {
+   "month": "2025-11",
+   "model": 2.727,
+   "neso": 2.109,
+   "naive": 7.848
+  },
+  {
+   "month": "2025-12",
+   "model": 2.621,
+   "neso": 2.138,
+   "naive": 7.648
+  },
+  {
+   "month": "2026-01",
+   "model": 2.28,
+   "neso": 2.093,
+   "naive": 9.194
+  },
+  {
+   "month": "2026-02",
+   "model": 2.286,
+   "neso": 2.386,
+   "naive": 7.305
+  },
+  {
+   "month": "2026-03",
+   "model": 3.531,
+   "neso": 3.593,
+   "naive": 8.239
+  },
+  {
+   "month": "2026-04",
+   "model": 3.809,
+   "neso": 3.292,
+   "naive": 11.583
+  },
+  {
+   "month": "2026-05",
+   "model": 3.623,
+   "neso": 3.39,
+   "naive": 8.652
+  },
+  {
+   "month": "2026-06",
+   "model": 4.211,
+   "neso": 4.314,
+   "naive": 8.965
+  },
+  {
+   "month": "2026-07",
+   "model": 4.872,
+   "neso": 3.87,
+   "naive": 8.275
+  },
+  {
+   "month": "2026-08",
+   "model": 4.049,
+   "neso": 3.082,
+   "naive": 7.953
+  },
+  {
+   "month": "2026-09",
+   "model": 3.943,
+   "neso": 3.193,
+   "naive": 7.517
+  },
+  {
+   "month": "2026-10",
+   "model": 3.648,
+   "neso": 2.908,
+   "naive": 8.191
+  },
+  {
+   "month": "2026-11",
+   "model": 2.246,
+   "neso": 2.109,
+   "naive": 6.649
+  },
+  {
+   "month": "2026-12",
+   "model": 2.325,
+   "neso": 1.731,
+   "naive": 8.281
+  }
+ ],
+ "days_compared": 704,
+ "days_model_better": 292,
+ "week": [
+  {
+   "t": "2026-11-29T00:00:00+00:00",
+   "actual": 27576.0,
+   "p10": 26795,
+   "p50": 27608,
+   "p90": 28876,
+   "neso": 26410
+  },
+  {
+   "t": "2026-11-29T00:30:00+00:00",
+   "actual": 28493.0,
+   "p10": 27107,
+   "p50": 27944,
+   "p90": 29249,
+   "neso": 27200
+  },
+  {
+   "t": "2026-11-29T01:00:00+00:00",
+   "actual": 27907.0,
+   "p10": 26724,
+   "p50": 27719,
+   "p90": 28662,
+   "neso": 27033
+  },
+  {
+   "t": "2026-11-29T01:30:00+00:00",
+   "actual": 27179.0,
+   "p10": 26301,
+   "p50": 27020,
+   "p90": 27952,
+   "neso": 26176
+  },
+  {
+   "t": "2026-11-29T02:00:00+00:00",
+   "actual": 26750.0,
+   "p10": 25937,
+   "p50": 26449,
+   "p90": 27376,
+   "neso": 26135
+  },
+  {
+   "t": "2026-11-29T02:30:00+00:00",
+   "actual": 26161.0,
+   "p10": 25593,
+   "p50": 26110,
+   "p90": 27199,
+   "neso": 25406
+  },
+  {
+   "t": "2026-11-29T03:00:00+00:00",
+   "actual": 25816.0,
+   "p10": 25001,
+   "p50": 25363,
+   "p90": 26330,
+   "neso": 24556
+  },
+  {
+   "t": "2026-11-29T03:30:00+00:00",
+   "actual": 24299.0,
+   "p10": 24406,
+   "p50": 24827,
+   "p90": 25786,
+   "neso": 24304
+  },
+  {
+   "t": "2026-11-29T04:00:00+00:00",
+   "actual": 23813.0,
+   "p10": 23654,
+   "p50": 24182,
+   "p90": 25183,
+   "neso": 23638
+  },
+  {
+   "t": "2026-11-29T04:30:00+00:00",
+   "actual": 23392.0,
+   "p10": 23310,
+   "p50": 23834,
+   "p90": 24806,
+   "neso": 23122
+  },
+  {
+   "t": "2026-11-29T05:00:00+00:00",
+   "actual": 23263.0,
+   "p10": 23371,
+   "p50": 23928,
+   "p90": 24817,
+   "neso": 22875
+  },
+  {
+   "t": "2026-11-29T05:30:00+00:00",
+   "actual": 22772.0,
+   "p10": 23172,
+   "p50": 23617,
+   "p90": 24549,
+   "neso": 22570
+  },
+  {
+   "t": "2026-11-29T06:00:00+00:00",
+   "actual": 23183.0,
+   "p10": 23633,
+   "p50": 24050,
+   "p90": 25185,
+   "neso": 23143
+  },
+  {
+   "t": "2026-11-29T06:30:00+00:00",
+   "actual": 23736.0,
+   "p10": 24181,
+   "p50": 24511,
+   "p90": 25677,
+   "neso": 23554
+  },
+  {
+   "t": "2026-11-29T07:00:00+00:00",
+   "actual": 24842.0,
+   "p10": 24945,
+   "p50": 25474,
+   "p90": 27276,
+   "neso": 24268
+  },
+  {
+   "t": "2026-11-29T07:30:00+00:00",
+   "actual": 25706.0,
+   "p10": 25017,
+   "p50": 25952,
+   "p90": 27554,
+   "neso": 24420
+  },
+  {
+   "t": "2026-11-29T08:00:00+00:00",
+   "actual": 27277.0,
+   "p10": 26563,
+   "p50": 26967,
+   "p90": 28303,
+   "neso": 26553
+  },
+  {
+   "t": "2026-11-29T08:30:00+00:00",
+   "actual": 27764.0,
+   "p10": 26783,
+   "p50": 27213,
+   "p90": 28558,
+   "neso": 27792
+  },
+  {
+   "t": "2026-11-29T09:00:00+00:00",
+   "actual": 28376.0,
+   "p10": 27469,
+   "p50": 27820,
+   "p90": 29528,
+   "neso": 28938
+  },
+  {
+   "t": "2026-11-29T09:30:00+00:00",
+   "actual": 28210.0,
+   "p10": 27174,
+   "p50": 27570,
+   "p90": 29143,
+   "neso": 29151
+  },
+  {
+   "t": "2026-11-29T10:00:00+00:00",
+   "actual": 27900.0,
+   "p10": 26852,
+   "p50": 27206,
+   "p90": 28658,
+   "neso": 29560
+  },
+  {
+   "t": "2026-11-29T10:30:00+00:00",
+   "actual": 27590.0,
+   "p10": 26759,
+   "p50": 27413,
+   "p90": 28820,
+   "neso": 29489
+  },
+  {
+   "t": "2026-11-29T11:00:00+00:00",
+   "actual": 27271.0,
+   "p10": 26585,
+   "p50": 27468,
+   "p90": 28618,
+   "neso": 29466
+  },
+  {
+   "t": "2026-11-29T11:30:00+00:00",
+   "actual": 27185.0,
+   "p10": 26966,
+   "p50": 28115,
+   "p90": 29269,
+   "neso": 29217
+  },
+  {
+   "t": "2026-11-29T12:00:00+00:00",
+   "actual": 27713.0,
+   "p10": 28065,
+   "p50": 28931,
+   "p90": 30178,
+   "neso": 29596
+  },
+  {
+   "t": "2026-11-29T12:30:00+00:00",
+   "actual": 28425.0,
+   "p10": 28006,
+   "p50": 29220,
+   "p90": 30503,
+   "neso": 30250
+  },
+  {
+   "t": "2026-11-29T13:00:00+00:00",
+   "actual": 29168.0,
+   "p10": 28199,
+   "p50": 29662,
+   "p90": 30735,
+   "neso": 30400
+  },
+  {
+   "t": "2026-11-29T13:30:00+00:00",
+   "actual": 30113.0,
+   "p10": 29457,
+   "p50": 30675,
+   "p90": 32123,
+   "neso": 30956
+  },
+  {
+   "t": "2026-11-29T14:00:00+00:00",
+   "actual": 31102.0,
+   "p10": 31493,
+   "p50": 32279,
+   "p90": 33852,
+   "neso": 31399
+  },
+  {
+   "t": "2026-11-29T14:30:00+00:00",
+   "actual": 31502.0,
+   "p10": 32278,
+   "p50": 33398,
+   "p90": 34846,
+   "neso": 32308
+  },
+  {
+   "t": "2026-11-29T15:00:00+00:00",
+   "actual": 33173.0,
+   "p10": 33977,
+   "p50": 35001,
+   "p90": 36444,
+   "neso": 34037
+  },
+  {
+   "t": "2026-11-29T15:30:00+00:00",
+   "actual": 35762.0,
+   "p10": 35374,
+   "p50": 36270,
+   "p90": 38232,
+   "neso": 35486
+  },
+  {
+   "t": "2026-11-29T16:00:00+00:00",
+   "actual": 36583.0,
+   "p10": 36653,
+   "p50": 37741,
+   "p90": 39730,
+   "neso": 37126
+  },
+  {
+   "t": "2026-11-29T16:30:00+00:00",
+   "actual": 38923.0,
+   "p10": 38474,
+   "p50": 39415,
+   "p90": 41203,
+   "neso": 38353
+  },
+  {
+   "t": "2026-11-29T17:00:00+00:00",
+   "actual": 39419.0,
+   "p10": 39294,
+   "p50": 40085,
+   "p90": 41169,
+   "neso": 38930
+  },
+  {
+   "t": "2026-11-29T17:30:00+00:00",
+   "actual": 38866.0,
+   "p10": 38474,
+   "p50": 39174,
+   "p90": 40462,
+   "neso": 38924
+  },
+  {
+   "t": "2026-11-29T18:00:00+00:00",
+   "actual": 38291.0,
+   "p10": 37289,
+   "p50": 38104,
+   "p90": 39445,
+   "neso": 38321
+  },
+  {
+   "t": "2026-11-29T18:30:00+00:00",
+   "actual": 37552.0,
+   "p10": 35955,
+   "p50": 36975,
+   "p90": 38391,
+   "neso": 37765
+  },
+  {
+   "t": "2026-11-29T19:00:00+00:00",
+   "actual": 36744.0,
+   "p10": 35413,
+   "p50": 36516,
+   "p90": 37557,
+   "neso": 36546
+  },
+  {
+   "t": "2026-11-29T19:30:00+00:00",
+   "actual": 35764.0,
+   "p10": 34618,
+   "p50": 35611,
+   "p90": 36573,
+   "neso": 35556
+  },
+  {
+   "t": "2026-11-29T20:00:00+00:00",
+   "actual": 34617.0,
+   "p10": 33931,
+   "p50": 34643,
+   "p90": 35825,
+   "neso": 34450
+  },
+  {
+   "t": "2026-11-29T20:30:00+00:00",
+   "actual": 33451.0,
+   "p10": 32784,
+   "p50": 33247,
+   "p90": 34580,
+   "neso": 33500
+  },
+  {
+   "t": "2026-11-29T21:00:00+00:00",
+   "actual": 31890.0,
+   "p10": 30572,
+   "p50": 31674,
+   "p90": 32638,
+   "neso": 31795
+  },
+  {
+   "t": "2026-11-29T21:30:00+00:00",
+   "actual": 30200.0,
+   "p10": 29294,
+   "p50": 29818,
+   "p90": 31060,
+   "neso": 30411
+  },
+  {
+   "t": "2026-11-29T22:00:00+00:00",
+   "actual": 28503.0,
+   "p10": 27521,
+   "p50": 28503,
+   "p90": 29858,
+   "neso": 28846
+  },
+  {
+   "t": "2026-11-29T22:30:00+00:00",
+   "actual": 26954.0,
+   "p10": 26044,
+   "p50": 26998,
+   "p90": 28432,
+   "neso": 27718
+  },
+  {
+   "t": "2026-11-29T23:00:00+00:00",
+   "actual": 25546.0,
+   "p10": 25162,
+   "p50": 25827,
+   "p90": 26895,
+   "neso": 26034
+  },
+  {
+   "t": "2026-11-29T23:30:00+00:00",
+   "actual": 24869.0,
+   "p10": 24739,
+   "p50": 25103,
+   "p90": 26320,
+   "neso": 25080
+  },
+  {
+   "t": "2026-11-30T00:00:00+00:00",
+   "actual": 25336.0,
+   "p10": 25035,
+   "p50": 25560,
+   "p90": 26924,
+   "neso": 25500
+  },
+  {
+   "t": "2026-11-30T00:30:00+00:00",
+   "actual": 26008.0,
+   "p10": 25558,
+   "p50": 26204,
+   "p90": 27541,
+   "neso": 26000
+  },
+  {
+   "t": "2026-11-30T01:00:00+00:00",
+   "actual": 25552.0,
+   "p10": 25281,
+   "p50": 25789,
+   "p90": 27162,
+   "neso": 25322
+  },
+  {
+   "t": "2026-11-30T01:30:00+00:00",
+   "actual": 24677.0,
+   "p10": 24422,
+   "p50": 24757,
+   "p90": 25983,
+   "neso": 24599
+  },
+  {
+   "t": "2026-11-30T02:00:00+00:00",
+   "actual": 24121.0,
+   "p10": 23728,
+   "p50": 24180,
+   "p90": 25466,
+   "neso": 24108
+  },
+  {
+   "t": "2026-11-30T02:30:00+00:00",
+   "actual": 23490.0,
+   "p10": 23261,
+   "p50": 23955,
+   "p90": 24855,
+   "neso": 23438
+  },
+  {
+   "t": "2026-11-30T03:00:00+00:00",
+   "actual": 23053.0,
+   "p10": 22532,
+   "p50": 23468,
+   "p90": 24249,
+   "neso": 23121
+  },
+  {
+   "t": "2026-11-30T03:30:00+00:00",
+   "actual": 22363.0,
+   "p10": 21735,
+   "p50": 22838,
+   "p90": 23571,
+   "neso": 22890
+  },
+  {
+   "t": "2026-11-30T04:00:00+00:00",
+   "actual": 21968.0,
+   "p10": 21552,
+   "p50": 22469,
+   "p90": 23380,
+   "neso": 22659
+  },
+  {
+   "t": "2026-11-30T04:30:00+00:00",
+   "actual": 21782.0,
+   "p10": 21161,
+   "p50": 22129,
+   "p90": 23023,
+   "neso": 21990
+  },
+  {
+   "t": "2026-11-30T05:00:00+00:00",
+   "actual": 22087.0,
+   "p10": 21792,
+   "p50": 22420,
+   "p90": 23276,
+   "neso": 22015
+  },
+  {
+   "t": "2026-11-30T05:30:00+00:00",
+   "actual": 22835.0,
+   "p10": 22365,
+   "p50": 23465,
+   "p90": 24346,
+   "neso": 22959
+  },
+  {
+   "t": "2026-11-30T06:00:00+00:00",
+   "actual": 25227.0,
+   "p10": 24714,
+   "p50": 25500,
+   "p90": 26981,
+   "neso": 25567
+  },
+  {
+   "t": "2026-11-30T06:30:00+00:00",
+   "actual": 27965.0,
+   "p10": 27290,
+   "p50": 28104,
+   "p90": 29615,
+   "neso": 27600
+  },
+  {
+   "t": "2026-11-30T07:00:00+00:00",
+   "actual": 31163.0,
+   "p10": 30146,
+   "p50": 32037,
+   "p90": 32937,
+   "neso": 30802
+  },
+  {
+   "t": "2026-11-30T07:30:00+00:00",
+   "actual": 32776.0,
+   "p10": 31532,
+   "p50": 32984,
+   "p90": 33783,
+   "neso": 32380
+  },
+  {
+   "t": "2026-11-30T08:00:00+00:00",
+   "actual": 34049.0,
+   "p10": 33841,
+   "p50": 35081,
+   "p90": 35729,
+   "neso": 33736
+  },
+  {
+   "t": "2026-11-30T08:30:00+00:00",
+   "actual": 34211.0,
+   "p10": 33981,
+   "p50": 35221,
+   "p90": 36059,
+   "neso": 33868
+  },
+  {
+   "t": "2026-11-30T09:00:00+00:00",
+   "actual": 34794.0,
+   "p10": 34968,
+   "p50": 35797,
+   "p90": 36565,
+   "neso": 34647
+  },
+  {
+   "t": "2026-11-30T09:30:00+00:00",
+   "actual": 34708.0,
+   "p10": 34267,
+   "p50": 35240,
+   "p90": 36417,
+   "neso": 34517
+  },
+  {
+   "t": "2026-11-30T10:00:00+00:00",
+   "actual": 34624.0,
+   "p10": 33635,
+   "p50": 34510,
+   "p90": 35696,
+   "neso": 34817
+  },
+  {
+   "t": "2026-11-30T10:30:00+00:00",
+   "actual": 34425.0,
+   "p10": 33451,
+   "p50": 34247,
+   "p90": 35388,
+   "neso": 35010
+  },
+  {
+   "t": "2026-11-30T11:00:00+00:00",
+   "actual": 34953.0,
+   "p10": 32982,
+   "p50": 33832,
+   "p90": 34946,
+   "neso": 34533
+  },
+  {
+   "t": "2026-11-30T11:30:00+00:00",
+   "actual": 35042.0,
+   "p10": 33659,
+   "p50": 34581,
+   "p90": 35295,
+   "neso": 34149
+  },
+  {
+   "t": "2026-11-30T12:00:00+00:00",
+   "actual": 35514.0,
+   "p10": 33919,
+   "p50": 35037,
+   "p90": 35604,
+   "neso": 34703
+  },
+  {
+   "t": "2026-11-30T12:30:00+00:00",
+   "actual": 35697.0,
+   "p10": 34454,
+   "p50": 35300,
+   "p90": 36321,
+   "neso": 34810
+  },
+  {
+   "t": "2026-11-30T13:00:00+00:00",
+   "actual": 36072.0,
+   "p10": 34860,
+   "p50": 35499,
+   "p90": 36509,
+   "neso": 34700
+  },
+  {
+   "t": "2026-11-30T13:30:00+00:00",
+   "actual": 36254.0,
+   "p10": 34864,
+   "p50": 35551,
+   "p90": 36864,
+   "neso": 35140
+  },
+  {
+   "t": "2026-11-30T14:00:00+00:00",
+   "actual": 36056.0,
+   "p10": 34948,
+   "p50": 35740,
+   "p90": 36881,
+   "neso": 35175
+  },
+  {
+   "t": "2026-11-30T14:30:00+00:00",
+   "actual": 36082.0,
+   "p10": 35313,
+   "p50": 35894,
+   "p90": 37426,
+   "neso": 35356
+  },
+  {
+   "t": "2026-11-30T15:00:00+00:00",
+   "actual": 36553.0,
+   "p10": 35536,
+   "p50": 36601,
+   "p90": 37234,
+   "neso": 35880
+  },
+  {
+   "t": "2026-11-30T15:30:00+00:00",
+   "actual": 37246.0,
+   "p10": 36563,
+   "p50": 37021,
+   "p90": 38410,
+   "neso": 36978
+  },
+  {
+   "t": "2026-11-30T16:00:00+00:00",
+   "actual": 38399.0,
+   "p10": 37091,
+   "p50": 38002,
+   "p90": 38963,
+   "neso": 38262
+  },
+  {
+   "t": "2026-11-30T16:30:00+00:00",
+   "actual": 39109.0,
+   "p10": 38123,
+   "p50": 38924,
+   "p90": 40147,
+   "neso": 38919
+  },
+  {
+   "t": "2026-11-30T17:00:00+00:00",
+   "actual": 39505.0,
+   "p10": 38049,
+   "p50": 39218,
+   "p90": 40537,
+   "neso": 39015
+  },
+  {
+   "t": "2026-11-30T17:30:00+00:00",
+   "actual": 39468.0,
+   "p10": 37978,
+   "p50": 39403,
+   "p90": 40811,
+   "neso": 39330
+  },
+  {
+   "t": "2026-11-30T18:00:00+00:00",
+   "actual": 38941.0,
+   "p10": 37711,
+   "p50": 38998,
+   "p90": 40239,
+   "neso": 38740
+  },
+  {
+   "t": "2026-11-30T18:30:00+00:00",
+   "actual": 38513.0,
+   "p10": 37247,
+   "p50": 37852,
+   "p90": 39800,
+   "neso": 38022
+  },
+  {
+   "t": "2026-11-30T19:00:00+00:00",
+   "actual": 37974.0,
+   "p10": 36373,
+   "p50": 37533,
+   "p90": 38917,
+   "neso": 37252
+  },
+  {
+   "t": "2026-11-30T19:30:00+00:00",
+   "actual": 36685.0,
+   "p10": 35745,
+   "p50": 36854,
+   "p90": 38252,
+   "neso": 35450
+  },
+  {
+   "t": "2026-11-30T20:00:00+00:00",
+   "actual": 35630.0,
+   "p10": 34480,
+   "p50": 35636,
+   "p90": 36762,
+   "neso": 34651
+  },
+  {
+   "t": "2026-11-30T20:30:00+00:00",
+   "actual": 34302.0,
+   "p10": 33467,
+   "p50": 34669,
+   "p90": 35381,
+   "neso": 33580
+  },
+  {
+   "t": "2026-11-30T21:00:00+00:00",
+   "actual": 32509.0,
+   "p10": 32111,
+   "p50": 33475,
+   "p90": 34092,
+   "neso": 32294
+  },
+  {
+   "t": "2026-11-30T21:30:00+00:00",
+   "actual": 30590.0,
+   "p10": 30344,
+   "p50": 31392,
+   "p90": 32722,
+   "neso": 30230
+  },
+  {
+   "t": "2026-11-30T22:00:00+00:00",
+   "actual": 28927.0,
+   "p10": 28528,
+   "p50": 29441,
+   "p90": 30360,
+   "neso": 28121
+  },
+  {
+   "t": "2026-11-30T22:30:00+00:00",
+   "actual": 27163.0,
+   "p10": 26524,
+   "p50": 27180,
+   "p90": 28785,
+   "neso": 26562
+  },
+  {
+   "t": "2026-11-30T23:00:00+00:00",
+   "actual": 25523.0,
+   "p10": 25249,
+   "p50": 25573,
+   "p90": 27014,
+   "neso": 25226
+  },
+  {
+   "t": "2026-11-30T23:30:00+00:00",
+   "actual": 24911.0,
+   "p10": 23831,
+   "p50": 24710,
+   "p90": 26030,
+   "neso": 24490
+  },
+  {
+   "t": "2026-12-01T00:00:00+00:00",
+   "actual": 26431.0,
+   "p10": 23760,
+   "p50": 25073,
+   "p90": 25472,
+   "neso": 25600
+  },
+  {
+   "t": "2026-12-01T00:30:00+00:00",
+   "actual": 26671.0,
+   "p10": 24198,
+   "p50": 25381,
+   "p90": 25842,
+   "neso": 25990
+  },
+  {
+   "t": "2026-12-01T01:00:00+00:00",
+   "actual": 26307.0,
+   "p10": 23910,
+   "p50": 25174,
+   "p90": 25615,
+   "neso": 25632
+  },
+  {
+   "t": "2026-12-01T01:30:00+00:00",
+   "actual": 25241.0,
+   "p10": 23482,
+   "p50": 24652,
+   "p90": 25192,
+   "neso": 24849
+  },
+  {
+   "t": "2026-12-01T02:00:00+00:00",
+   "actual": 24353.0,
+   "p10": 23179,
+   "p50": 24123,
+   "p90": 24876,
+   "neso": 24195
+  },
+  {
+   "t": "2026-12-01T02:30:00+00:00",
+   "actual": 24311.0,
+   "p10": 22507,
+   "p50": 23543,
+   "p90": 24099,
+   "neso": 23675
+  },
+  {
+   "t": "2026-12-01T03:00:00+00:00",
+   "actual": 23440.0,
+   "p10": 22097,
+   "p50": 23186,
+   "p90": 23725,
+   "neso": 23406
+  },
+  {
+   "t": "2026-12-01T03:30:00+00:00",
+   "actual": 23136.0,
+   "p10": 21361,
+   "p50": 22492,
+   "p90": 23199,
+   "neso": 22869
+  },
+  {
+   "t": "2026-12-01T04:00:00+00:00",
+   "actual": 21902.0,
+   "p10": 20957,
+   "p50": 22049,
+   "p90": 22894,
+   "neso": 21720
+  },
+  {
+   "t": "2026-12-01T04:30:00+00:00",
+   "actual": 21787.0,
+   "p10": 20977,
+   "p50": 21886,
+   "p90": 22742,
+   "neso": 21818
+  },
+  {
+   "t": "2026-12-01T05:00:00+00:00",
+   "actual": 22897.0,
+   "p10": 21253,
+   "p50": 22244,
+   "p90": 23031,
+   "neso": 22477
+  },
+  {
+   "t": "2026-12-01T05:30:00+00:00",
+   "actual": 23124.0,
+   "p10": 22024,
+   "p50": 23267,
+   "p90": 23808,
+   "neso": 23252
+  },
+  {
+   "t": "2026-12-01T06:00:00+00:00",
+   "actual": 25527.0,
+   "p10": 25006,
+   "p50": 25873,
+   "p90": 27116,
+   "neso": 25356
+  },
+  {
+   "t": "2026-12-01T06:30:00+00:00",
+   "actual": 27631.0,
+   "p10": 26708,
+   "p50": 28589,
+   "p90": 29238,
+   "neso": 27520
+  },
+  {
+   "t": "2026-12-01T07:00:00+00:00",
+   "actual": 30423.0,
+   "p10": 28917,
+   "p50": 31586,
+   "p90": 32013,
+   "neso": 30179
+  },
+  {
+   "t": "2026-12-01T07:30:00+00:00",
+   "actual": 31977.0,
+   "p10": 30945,
+   "p50": 32814,
+   "p90": 33284,
+   "neso": 31490
+  },
+  {
+   "t": "2026-12-01T08:00:00+00:00",
+   "actual": 33339.0,
+   "p10": 32778,
+   "p50": 34246,
+   "p90": 34937,
+   "neso": 33218
+  },
+  {
+   "t": "2026-12-01T08:30:00+00:00",
+   "actual": 33873.0,
+   "p10": 33885,
+   "p50": 34941,
+   "p90": 35927,
+   "neso": 34048
+  },
+  {
+   "t": "2026-12-01T09:00:00+00:00",
+   "actual": 35282.0,
+   "p10": 34690,
+   "p50": 35801,
+   "p90": 36708,
+   "neso": 35071
+  },
+  {
+   "t": "2026-12-01T09:30:00+00:00",
+   "actual": 35689.0,
+   "p10": 35073,
+   "p50": 35819,
+   "p90": 36526,
+   "neso": 35080
+  },
+  {
+   "t": "2026-12-01T10:00:00+00:00",
+   "actual": 35742.0,
+   "p10": 35509,
+   "p50": 36263,
+   "p90": 36686,
+   "neso": 34707
+  },
+  {
+   "t": "2026-12-01T10:30:00+00:00",
+   "actual": 35686.0,
+   "p10": 35588,
+   "p50": 36445,
+   "p90": 36783,
+   "neso": 34928
+  },
+  {
+   "t": "2026-12-01T11:00:00+00:00",
+   "actual": 35738.0,
+   "p10": 35953,
+   "p50": 36460,
+   "p90": 36987,
+   "neso": 34921
+  },
+  {
+   "t": "2026-12-01T11:30:00+00:00",
+   "actual": 35607.0,
+   "p10": 36078,
+   "p50": 36882,
+   "p90": 37491,
+   "neso": 35026
+  },
+  {
+   "t": "2026-12-01T12:00:00+00:00",
+   "actual": 35981.0,
+   "p10": 36375,
+   "p50": 36950,
+   "p90": 37753,
+   "neso": 34990
+  },
+  {
+   "t": "2026-12-01T12:30:00+00:00",
+   "actual": 35817.0,
+   "p10": 35906,
+   "p50": 36562,
+   "p90": 37420,
+   "neso": 34875
+  },
+  {
+   "t": "2026-12-01T13:00:00+00:00",
+   "actual": 35841.0,
+   "p10": 35817,
+   "p50": 36462,
+   "p90": 36831,
+   "neso": 34982
+  },
+  {
+   "t": "2026-12-01T13:30:00+00:00",
+   "actual": 35470.0,
+   "p10": 35540,
+   "p50": 36270,
+   "p90": 36667,
+   "neso": 35060
+  },
+  {
+   "t": "2026-12-01T14:00:00+00:00",
+   "actual": 35140.0,
+   "p10": 35143,
+   "p50": 36105,
+   "p90": 36568,
+   "neso": 35068
+  },
+  {
+   "t": "2026-12-01T14:30:00+00:00",
+   "actual": 35471.0,
+   "p10": 34566,
+   "p50": 36039,
+   "p90": 36486,
+   "neso": 34904
+  },
+  {
+   "t": "2026-12-01T15:00:00+00:00",
+   "actual": 35501.0,
+   "p10": 34646,
+   "p50": 36333,
+   "p90": 36812,
+   "neso": 34730
+  },
+  {
+   "t": "2026-12-01T15:30:00+00:00",
+   "actual": 36235.0,
+   "p10": 35805,
+   "p50": 36807,
+   "p90": 38149,
+   "neso": 35690
+  },
+  {
+   "t": "2026-12-01T16:00:00+00:00",
+   "actual": 37392.0,
+   "p10": 36499,
+   "p50": 38313,
+   "p90": 39077,
+   "neso": 36689
+  },
+  {
+   "t": "2026-12-01T16:30:00+00:00",
+   "actual": 38088.0,
+   "p10": 37929,
+   "p50": 38982,
+   "p90": 39981,
+   "neso": 37827
+  },
+  {
+   "t": "2026-12-01T17:00:00+00:00",
+   "actual": 38552.0,
+   "p10": 38102,
+   "p50": 39178,
+   "p90": 40010,
+   "neso": 38340
+  },
+  {
+   "t": "2026-12-01T17:30:00+00:00",
+   "actual": 38256.0,
+   "p10": 37931,
+   "p50": 38633,
+   "p90": 40000,
+   "neso": 38286
+  },
+  {
+   "t": "2026-12-01T18:00:00+00:00",
+   "actual": 37925.0,
+   "p10": 37401,
+   "p50": 37783,
+   "p90": 39545,
+   "neso": 37981
+  },
+  {
+   "t": "2026-12-01T18:30:00+00:00",
+   "actual": 36699.0,
+   "p10": 36804,
+   "p50": 37550,
+   "p90": 39067,
+   "neso": 37379
+  },
+  {
+   "t": "2026-12-01T19:00:00+00:00",
+   "actual": 36812.0,
+   "p10": 35992,
+   "p50": 36982,
+   "p90": 38401,
+   "neso": 36400
+  },
+  {
+   "t": "2026-12-01T19:30:00+00:00",
+   "actual": 35700.0,
+   "p10": 35057,
+   "p50": 36610,
+   "p90": 37502,
+   "neso": 35759
+  },
+  {
+   "t": "2026-12-01T20:00:00+00:00",
+   "actual": 34685.0,
+   "p10": 34004,
+   "p50": 35488,
+   "p90": 36377,
+   "neso": 34840
+  },
+  {
+   "t": "2026-12-01T20:30:00+00:00",
+   "actual": 33906.0,
+   "p10": 32727,
+   "p50": 33492,
+   "p90": 34186,
+   "neso": 33880
+  },
+  {
+   "t": "2026-12-01T21:00:00+00:00",
+   "actual": 32392.0,
+   "p10": 30917,
+   "p50": 32152,
+   "p90": 32602,
+   "neso": 32450
+  },
+  {
+   "t": "2026-12-01T21:30:00+00:00",
+   "actual": 30797.0,
+   "p10": 29705,
+   "p50": 31271,
+   "p90": 31604,
+   "neso": 31268
+  },
+  {
+   "t": "2026-12-01T22:00:00+00:00",
+   "actual": 29117.0,
+   "p10": 28572,
+   "p50": 29598,
+   "p90": 30397,
+   "neso": 29705
+  },
+  {
+   "t": "2026-12-01T22:30:00+00:00",
+   "actual": 27494.0,
+   "p10": 26257,
+   "p50": 27473,
+   "p90": 28407,
+   "neso": 28351
+  },
+  {
+   "t": "2026-12-01T23:00:00+00:00",
+   "actual": 26451.0,
+   "p10": 24900,
+   "p50": 25973,
+   "p90": 26862,
+   "neso": 26897
+  },
+  {
+   "t": "2026-12-01T23:30:00+00:00",
+   "actual": 25776.0,
+   "p10": 24551,
+   "p50": 25599,
+   "p90": 26455,
+   "neso": 26090
+  },
+  {
+   "t": "2026-12-02T00:00:00+00:00",
+   "actual": 26180.0,
+   "p10": 25386,
+   "p50": 26774,
+   "p90": 27142,
+   "neso": 26760
+  },
+  {
+   "t": "2026-12-02T00:30:00+00:00",
+   "actual": 26742.0,
+   "p10": 25889,
+   "p50": 27313,
+   "p90": 27704,
+   "neso": 27120
+  },
+  {
+   "t": "2026-12-02T01:00:00+00:00",
+   "actual": 26504.0,
+   "p10": 25925,
+   "p50": 27133,
+   "p90": 27652,
+   "neso": 26775
+  },
+  {
+   "t": "2026-12-02T01:30:00+00:00",
+   "actual": 25722.0,
+   "p10": 25642,
+   "p50": 26580,
+   "p90": 27080,
+   "neso": 26040
+  },
+  {
+   "t": "2026-12-02T02:00:00+00:00",
+   "actual": 25431.0,
+   "p10": 24983,
+   "p50": 25830,
+   "p90": 26226,
+   "neso": 25653
+  },
+  {
+   "t": "2026-12-02T02:30:00+00:00",
+   "actual": 24914.0,
+   "p10": 24717,
+   "p50": 25509,
+   "p90": 26042,
+   "neso": 24897
+  },
+  {
+   "t": "2026-12-02T03:00:00+00:00",
+   "actual": 24268.0,
+   "p10": 24123,
+   "p50": 25165,
+   "p90": 25845,
+   "neso": 24535
+  },
+  {
+   "t": "2026-12-02T03:30:00+00:00",
+   "actual": 23738.0,
+   "p10": 24083,
+   "p50": 24696,
+   "p90": 25407,
+   "neso": 24218
+  },
+  {
+   "t": "2026-12-02T04:00:00+00:00",
+   "actual": 23270.0,
+   "p10": 23748,
+   "p50": 24283,
+   "p90": 25246,
+   "neso": 24028
+  },
+  {
+   "t": "2026-12-02T04:30:00+00:00",
+   "actual": 23458.0,
+   "p10": 23665,
+   "p50": 24285,
+   "p90": 25210,
+   "neso": 23905
+  },
+  {
+   "t": "2026-12-02T05:00:00+00:00",
+   "actual": 23815.0,
+   "p10": 24030,
+   "p50": 24709,
+   "p90": 25531,
+   "neso": 23570
+  },
+  {
+   "t": "2026-12-02T05:30:00+00:00",
+   "actual": 24835.0,
+   "p10": 24798,
+   "p50": 25584,
+   "p90": 26177,
+   "neso": 24851
+  },
+  {
+   "t": "2026-12-02T06:00:00+00:00",
+   "actual": 27595.0,
+   "p10": 27161,
+   "p50": 28059,
+   "p90": 28837,
+   "neso": 27124
+  },
+  {
+   "t": "2026-12-02T06:30:00+00:00",
+   "actual": 30144.0,
+   "p10": 29076,
+   "p50": 30089,
+   "p90": 31556,
+   "neso": 29881
+  },
+  {
+   "t": "2026-12-02T07:00:00+00:00",
+   "actual": 33097.0,
+   "p10": 32352,
+   "p50": 32782,
+   "p90": 34212,
+   "neso": 32543
+  },
+  {
+   "t": "2026-12-02T07:30:00+00:00",
+   "actual": 34617.0,
+   "p10": 33938,
+   "p50": 34444,
+   "p90": 36550,
+   "neso": 33990
+  },
+  {
+   "t": "2026-12-02T08:00:00+00:00",
+   "actual": 35553.0,
+   "p10": 35288,
+   "p50": 36369,
+   "p90": 37339,
+   "neso": 35743
+  },
+  {
+   "t": "2026-12-02T08:30:00+00:00",
+   "actual": 35781.0,
+   "p10": 35751,
+   "p50": 37175,
+   "p90": 37852,
+   "neso": 36137
+  },
+  {
+   "t": "2026-12-02T09:00:00+00:00",
+   "actual": 36455.0,
+   "p10": 36807,
+   "p50": 38050,
+   "p90": 39122,
+   "neso": 37049
+  },
+  {
+   "t": "2026-12-02T09:30:00+00:00",
+   "actual": 36892.0,
+   "p10": 37169,
+   "p50": 38281,
+   "p90": 39483,
+   "neso": 37130
+  },
+  {
+   "t": "2026-12-02T10:00:00+00:00",
+   "actual": 36821.0,
+   "p10": 37030,
+   "p50": 38095,
+   "p90": 39500,
+   "neso": 36836
+  },
+  {
+   "t": "2026-12-02T10:30:00+00:00",
+   "actual": 37151.0,
+   "p10": 37224,
+   "p50": 38156,
+   "p90": 39606,
+   "neso": 36598
+  },
+  {
+   "t": "2026-12-02T11:00:00+00:00",
+   "actual": 36855.0,
+   "p10": 37223,
+   "p50": 38292,
+   "p90": 39780,
+   "neso": 36458
+  },
+  {
+   "t": "2026-12-02T11:30:00+00:00",
+   "actual": 37073.0,
+   "p10": 36871,
+   "p50": 38379,
+   "p90": 39473,
+   "neso": 36374
+  },
+  {
+   "t": "2026-12-02T12:00:00+00:00",
+   "actual": 37489.0,
+   "p10": 36765,
+   "p50": 38153,
+   "p90": 39245,
+   "neso": 36399
+  },
+  {
+   "t": "2026-12-02T12:30:00+00:00",
+   "actual": 37391.0,
+   "p10": 36769,
+   "p50": 37966,
+   "p90": 39412,
+   "neso": 36680
+  },
+  {
+   "t": "2026-12-02T13:00:00+00:00",
+   "actual": 37285.0,
+   "p10": 36831,
+   "p50": 38036,
+   "p90": 39349,
+   "neso": 36535
+  },
+  {
+   "t": "2026-12-02T13:30:00+00:00",
+   "actual": 36527.0,
+   "p10": 36863,
+   "p50": 38124,
+   "p90": 39070,
+   "neso": 36542
+  },
+  {
+   "t": "2026-12-02T14:00:00+00:00",
+   "actual": 36294.0,
+   "p10": 36796,
+   "p50": 38052,
+   "p90": 39061,
+   "neso": 36520
+  },
+  {
+   "t": "2026-12-02T14:30:00+00:00",
+   "actual": 36080.0,
+   "p10": 36840,
+   "p50": 37806,
+   "p90": 39016,
+   "neso": 37086
+  },
+  {
+   "t": "2026-12-02T15:00:00+00:00",
+   "actual": 35949.0,
+   "p10": 36960,
+   "p50": 38100,
+   "p90": 39343,
+   "neso": 37369
+  },
+  {
+   "t": "2026-12-02T15:30:00+00:00",
+   "actual": 37489.0,
+   "p10": 38216,
+   "p50": 39077,
+   "p90": 40550,
+   "neso": 38429
+  },
+  {
+   "t": "2026-12-02T16:00:00+00:00",
+   "actual": 38736.0,
+   "p10": 38675,
+   "p50": 39707,
+   "p90": 41759,
+   "neso": 39846
+  },
+  {
+   "t": "2026-12-02T16:30:00+00:00",
+   "actual": 39753.0,
+   "p10": 40009,
+   "p50": 40961,
+   "p90": 42888,
+   "neso": 40617
+  },
+  {
+   "t": "2026-12-02T17:00:00+00:00",
+   "actual": 40298.0,
+   "p10": 41076,
+   "p50": 41994,
+   "p90": 43323,
+   "neso": 41075
+  },
+  {
+   "t": "2026-12-02T17:30:00+00:00",
+   "actual": 40710.0,
+   "p10": 41020,
+   "p50": 41929,
+   "p90": 43242,
+   "neso": 41140
+  },
+  {
+   "t": "2026-12-02T18:00:00+00:00",
+   "actual": 40586.0,
+   "p10": 40716,
+   "p50": 41466,
+   "p90": 42977,
+   "neso": 41075
+  },
+  {
+   "t": "2026-12-02T18:30:00+00:00",
+   "actual": 40005.0,
+   "p10": 40005,
+   "p50": 40813,
+   "p90": 42430,
+   "neso": 40666
+  },
+  {
+   "t": "2026-12-02T19:00:00+00:00",
+   "actual": 39275.0,
+   "p10": 39524,
+   "p50": 40496,
+   "p90": 41897,
+   "neso": 39708
+  },
+  {
+   "t": "2026-12-02T19:30:00+00:00",
+   "actual": 38274.0,
+   "p10": 38374,
+   "p50": 39317,
+   "p90": 40646,
+   "neso": 38957
+  },
+  {
+   "t": "2026-12-02T20:00:00+00:00",
+   "actual": 37045.0,
+   "p10": 37349,
+   "p50": 38506,
+   "p90": 39514,
+   "neso": 38073
+  },
+  {
+   "t": "2026-12-02T20:30:00+00:00",
+   "actual": 35627.0,
+   "p10": 36288,
+   "p50": 36862,
+   "p90": 38323,
+   "neso": 36930
+  },
+  {
+   "t": "2026-12-02T21:00:00+00:00",
+   "actual": 34075.0,
+   "p10": 34554,
+   "p50": 34991,
+   "p90": 36495,
+   "neso": 35442
+  },
+  {
+   "t": "2026-12-02T21:30:00+00:00",
+   "actual": 32738.0,
+   "p10": 32787,
+   "p50": 33443,
+   "p90": 34741,
+   "neso": 34430
+  },
+  {
+   "t": "2026-12-02T22:00:00+00:00",
+   "actual": 31383.0,
+   "p10": 30971,
+   "p50": 31828,
+   "p90": 32998,
+   "neso": 32633
+  },
+  {
+   "t": "2026-12-02T22:30:00+00:00",
+   "actual": 30219.0,
+   "p10": 29164,
+   "p50": 30213,
+   "p90": 31570,
+   "neso": 30579
+  },
+  {
+   "t": "2026-12-02T23:00:00+00:00",
+   "actual": 28805.0,
+   "p10": 27893,
+   "p50": 28715,
+   "p90": 30040,
+   "neso": 29463
+  },
+  {
+   "t": "2026-12-02T23:30:00+00:00",
+   "actual": 28108.0,
+   "p10": 27268,
+   "p50": 28066,
+   "p90": 29419,
+   "neso": 28180
+  },
+  {
+   "t": "2026-12-03T00:00:00+00:00",
+   "actual": 29010.0,
+   "p10": 27588,
+   "p50": 28612,
+   "p90": 29828,
+   "neso": 28590
+  },
+  {
+   "t": "2026-12-03T00:30:00+00:00",
+   "actual": 29746.0,
+   "p10": 28011,
+   "p50": 29331,
+   "p90": 30505,
+   "neso": 29100
+  },
+  {
+   "t": "2026-12-03T01:00:00+00:00",
+   "actual": 29160.0,
+   "p10": 27256,
+   "p50": 28703,
+   "p90": 29822,
+   "neso": 28479
+  },
+  {
+   "t": "2026-12-03T01:30:00+00:00",
+   "actual": 27747.0,
+   "p10": 26875,
+   "p50": 27925,
+   "p90": 28894,
+   "neso": 28270
+  },
+  {
+   "t": "2026-12-03T02:00:00+00:00",
+   "actual": 28007.0,
+   "p10": 26481,
+   "p50": 27308,
+   "p90": 28597,
+   "neso": 27348
+  },
+  {
+   "t": "2026-12-03T02:30:00+00:00",
+   "actual": 27390.0,
+   "p10": 25667,
+   "p50": 26896,
+   "p90": 28020,
+   "neso": 27103
+  },
+  {
+   "t": "2026-12-03T03:00:00+00:00",
+   "actual": 27129.0,
+   "p10": 24931,
+   "p50": 26262,
+   "p90": 27242,
+   "neso": 26405
+  },
+  {
+   "t": "2026-12-03T03:30:00+00:00",
+   "actual": 26236.0,
+   "p10": 24529,
+   "p50": 25602,
+   "p90": 26731,
+   "neso": 25692
+  },
+  {
+   "t": "2026-12-03T04:00:00+00:00",
+   "actual": 25631.0,
+   "p10": 23722,
+   "p50": 24882,
+   "p90": 25988,
+   "neso": 25058
+  },
+  {
+   "t": "2026-12-03T04:30:00+00:00",
+   "actual": 25828.0,
+   "p10": 23722,
+   "p50": 24946,
+   "p90": 26025,
+   "neso": 25040
+  },
+  {
+   "t": "2026-12-03T05:00:00+00:00",
+   "actual": 25935.0,
+   "p10": 24701,
+   "p50": 25524,
+   "p90": 26482,
+   "neso": 25393
+  },
+  {
+   "t": "2026-12-03T05:30:00+00:00",
+   "actual": 26617.0,
+   "p10": 25343,
+   "p50": 25976,
+   "p90": 27205,
+   "neso": 25918
+  },
+  {
+   "t": "2026-12-03T06:00:00+00:00",
+   "actual": 28910.0,
+   "p10": 27577,
+   "p50": 28736,
+   "p90": 30044,
+   "neso": 28385
+  },
+  {
+   "t": "2026-12-03T06:30:00+00:00",
+   "actual": 31250.0,
+   "p10": 29702,
+   "p50": 30413,
+   "p90": 32368,
+   "neso": 31092
+  },
+  {
+   "t": "2026-12-03T07:00:00+00:00",
+   "actual": 34993.0,
+   "p10": 32930,
+   "p50": 33571,
+   "p90": 35205,
+   "neso": 34101
+  },
+  {
+   "t": "2026-12-03T07:30:00+00:00",
+   "actual": 35575.0,
+   "p10": 34746,
+   "p50": 35157,
+   "p90": 36614,
+   "neso": 35150
+  },
+  {
+   "t": "2026-12-03T08:00:00+00:00",
+   "actual": 36319.0,
+   "p10": 36494,
+   "p50": 36814,
+   "p90": 38483,
+   "neso": 36116
+  },
+  {
+   "t": "2026-12-03T08:30:00+00:00",
+   "actual": 37096.0,
+   "p10": 36675,
+   "p50": 37071,
+   "p90": 38673,
+   "neso": 37278
+  },
+  {
+   "t": "2026-12-03T09:00:00+00:00",
+   "actual": 38732.0,
+   "p10": 37636,
+   "p50": 38225,
+   "p90": 39458,
+   "neso": 38000
+  },
+  {
+   "t": "2026-12-03T09:30:00+00:00",
+   "actual": 38190.0,
+   "p10": 37576,
+   "p50": 37973,
+   "p90": 39535,
+   "neso": 37541
+  },
+  {
+   "t": "2026-12-03T10:00:00+00:00",
+   "actual": 37268.0,
+   "p10": 37339,
+   "p50": 37666,
+   "p90": 39226,
+   "neso": 37073
+  },
+  {
+   "t": "2026-12-03T10:30:00+00:00",
+   "actual": 37015.0,
+   "p10": 37086,
+   "p50": 37548,
+   "p90": 38995,
+   "neso": 36568
+  },
+  {
+   "t": "2026-12-03T11:00:00+00:00",
+   "actual": 36853.0,
+   "p10": 37048,
+   "p50": 37616,
+   "p90": 39117,
+   "neso": 35893
+  },
+  {
+   "t": "2026-12-03T11:30:00+00:00",
+   "actual": 36721.0,
+   "p10": 36803,
+   "p50": 37224,
+   "p90": 38935,
+   "neso": 36029
+  },
+  {
+   "t": "2026-12-03T12:00:00+00:00",
+   "actual": 37242.0,
+   "p10": 36800,
+   "p50": 37119,
+   "p90": 38884,
+   "neso": 36303
+  },
+  {
+   "t": "2026-12-03T12:30:00+00:00",
+   "actual": 37290.0,
+   "p10": 36894,
+   "p50": 37240,
+   "p90": 38978,
+   "neso": 36450
+  },
+  {
+   "t": "2026-12-03T13:00:00+00:00",
+   "actual": 37533.0,
+   "p10": 37222,
+   "p50": 37595,
+   "p90": 39169,
+   "neso": 36699
+  },
+  {
+   "t": "2026-12-03T13:30:00+00:00",
+   "actual": 37426.0,
+   "p10": 37209,
+   "p50": 37637,
+   "p90": 39162,
+   "neso": 36460
+  },
+  {
+   "t": "2026-12-03T14:00:00+00:00",
+   "actual": 37442.0,
+   "p10": 37203,
+   "p50": 37529,
+   "p90": 39031,
+   "neso": 36466
+  },
+  {
+   "t": "2026-12-03T14:30:00+00:00",
+   "actual": 37531.0,
+   "p10": 37739,
+   "p50": 38201,
+   "p90": 39755,
+   "neso": 36459
+  },
+  {
+   "t": "2026-12-03T15:00:00+00:00",
+   "actual": 37633.0,
+   "p10": 38303,
+   "p50": 38905,
+   "p90": 40189,
+   "neso": 36733
+  },
+  {
+   "t": "2026-12-03T15:30:00+00:00",
+   "actual": 38706.0,
+   "p10": 39331,
+   "p50": 39814,
+   "p90": 41454,
+   "neso": 38127
+  },
+  {
+   "t": "2026-12-03T16:00:00+00:00",
+   "actual": 40271.0,
+   "p10": 40011,
+   "p50": 40457,
+   "p90": 42475,
+   "neso": 39260
+  },
+  {
+   "t": "2026-12-03T16:30:00+00:00",
+   "actual": 41410.0,
+   "p10": 40947,
+   "p50": 41347,
+   "p90": 43526,
+   "neso": 40413
+  },
+  {
+   "t": "2026-12-03T17:00:00+00:00",
+   "actual": 41491.0,
+   "p10": 41614,
+   "p50": 41961,
+   "p90": 43836,
+   "neso": 41090
+  },
+  {
+   "t": "2026-12-03T17:30:00+00:00",
+   "actual": 41403.0,
+   "p10": 41286,
+   "p50": 41649,
+   "p90": 43816,
+   "neso": 40854
+  },
+  {
+   "t": "2026-12-03T18:00:00+00:00",
+   "actual": 40886.0,
+   "p10": 40972,
+   "p50": 41312,
+   "p90": 43374,
+   "neso": 40567
+  },
+  {
+   "t": "2026-12-03T18:30:00+00:00",
+   "actual": 40449.0,
+   "p10": 40236,
+   "p50": 40657,
+   "p90": 42777,
+   "neso": 40126
+  },
+  {
+   "t": "2026-12-03T19:00:00+00:00",
+   "actual": 40180.0,
+   "p10": 39816,
+   "p50": 40165,
+   "p90": 42268,
+   "neso": 39348
+  },
+  {
+   "t": "2026-12-03T19:30:00+00:00",
+   "actual": 39224.0,
+   "p10": 38811,
+   "p50": 39157,
+   "p90": 41083,
+   "neso": 38754
+  },
+  {
+   "t": "2026-12-03T20:00:00+00:00",
+   "actual": 37989.0,
+   "p10": 38097,
+   "p50": 38725,
+   "p90": 40133,
+   "neso": 37448
+  },
+  {
+   "t": "2026-12-03T20:30:00+00:00",
+   "actual": 36654.0,
+   "p10": 37395,
+   "p50": 37937,
+   "p90": 39335,
+   "neso": 36500
+  },
+  {
+   "t": "2026-12-03T21:00:00+00:00",
+   "actual": 34999.0,
+   "p10": 35208,
+   "p50": 35909,
+   "p90": 37146,
+   "neso": 35111
+  },
+  {
+   "t": "2026-12-03T21:30:00+00:00",
+   "actual": 33396.0,
+   "p10": 33509,
+   "p50": 34053,
+   "p90": 35526,
+   "neso": 33492
+  },
+  {
+   "t": "2026-12-03T22:00:00+00:00",
+   "actual": 32003.0,
+   "p10": 31457,
+   "p50": 32086,
+   "p90": 33629,
+   "neso": 31552
+  },
+  {
+   "t": "2026-12-03T22:30:00+00:00",
+   "actual": 30366.0,
+   "p10": 29969,
+   "p50": 30425,
+   "p90": 32021,
+   "neso": 29940
+  },
+  {
+   "t": "2026-12-03T23:00:00+00:00",
+   "actual": 28749.0,
+   "p10": 28841,
+   "p50": 29318,
+   "p90": 30964,
+   "neso": 29002
+  },
+  {
+   "t": "2026-12-03T23:30:00+00:00",
+   "actual": 28057.0,
+   "p10": 27567,
+   "p50": 28056,
+   "p90": 29685,
+   "neso": 28410
+  },
+  {
+   "t": "2026-12-04T00:00:00+00:00",
+   "actual": 28484.0,
+   "p10": 28349,
+   "p50": 28997,
+   "p90": 30268,
+   "neso": 29390
+  },
+  {
+   "t": "2026-12-04T00:30:00+00:00",
+   "actual": 29582.0,
+   "p10": 28758,
+   "p50": 29728,
+   "p90": 30907,
+   "neso": 30130
+  },
+  {
+   "t": "2026-12-04T01:00:00+00:00",
+   "actual": 28942.0,
+   "p10": 28452,
+   "p50": 29239,
+   "p90": 30797,
+   "neso": 29711
+  },
+  {
+   "t": "2026-12-04T01:30:00+00:00",
+   "actual": 28358.0,
+   "p10": 28087,
+   "p50": 28952,
+   "p90": 30614,
+   "neso": 29082
+  },
+  {
+   "t": "2026-12-04T02:00:00+00:00",
+   "actual": 27660.0,
+   "p10": 27122,
+   "p50": 28440,
+   "p90": 29879,
+   "neso": 27847
+  },
+  {
+   "t": "2026-12-04T02:30:00+00:00",
+   "actual": 27177.0,
+   "p10": 26515,
+   "p50": 27841,
+   "p90": 29059,
+   "neso": 26957
+  },
+  {
+   "t": "2026-12-04T03:00:00+00:00",
+   "actual": 26825.0,
+   "p10": 25876,
+   "p50": 26582,
+   "p90": 27981,
+   "neso": 26627
+  },
+  {
+   "t": "2026-12-04T03:30:00+00:00",
+   "actual": 26411.0,
+   "p10": 25220,
+   "p50": 25999,
+   "p90": 27298,
+   "neso": 25861
+  },
+  {
+   "t": "2026-12-04T04:00:00+00:00",
+   "actual": 25876.0,
+   "p10": 24534,
+   "p50": 25293,
+   "p90": 26700,
+   "neso": 25358
+  },
+  {
+   "t": "2026-12-04T04:30:00+00:00",
+   "actual": 25671.0,
+   "p10": 24365,
+   "p50": 25315,
+   "p90": 26740,
+   "neso": 25090
+  },
+  {
+   "t": "2026-12-04T05:00:00+00:00",
+   "actual": 25919.0,
+   "p10": 24788,
+   "p50": 25885,
+   "p90": 27238,
+   "neso": 25103
+  },
+  {
+   "t": "2026-12-04T05:30:00+00:00",
+   "actual": 26309.0,
+   "p10": 25331,
+   "p50": 26493,
+   "p90": 27924,
+   "neso": 25443
+  },
+  {
+   "t": "2026-12-04T06:00:00+00:00",
+   "actual": 28279.0,
+   "p10": 27557,
+   "p50": 28817,
+   "p90": 30825,
+   "neso": 28469
+  },
+  {
+   "t": "2026-12-04T06:30:00+00:00",
+   "actual": 30179.0,
+   "p10": 29723,
+   "p50": 30811,
+   "p90": 32716,
+   "neso": 30940
+  },
+  {
+   "t": "2026-12-04T07:00:00+00:00",
+   "actual": 33223.0,
+   "p10": 32932,
+   "p50": 33352,
+   "p90": 35391,
+   "neso": 33421
+  },
+  {
+   "t": "2026-12-04T07:30:00+00:00",
+   "actual": 34884.0,
+   "p10": 34378,
+   "p50": 34957,
+   "p90": 36806,
+   "neso": 34800
+  },
+  {
+   "t": "2026-12-04T08:00:00+00:00",
+   "actual": 35856.0,
+   "p10": 36111,
+   "p50": 36653,
+   "p90": 38391,
+   "neso": 36351
+  },
+  {
+   "t": "2026-12-04T08:30:00+00:00",
+   "actual": 36430.0,
+   "p10": 36461,
+   "p50": 36832,
+   "p90": 38724,
+   "neso": 36774
+  },
+  {
+   "t": "2026-12-04T09:00:00+00:00",
+   "actual": 37185.0,
+   "p10": 37060,
+   "p50": 37469,
+   "p90": 39196,
+   "neso": 37470
+  },
+  {
+   "t": "2026-12-04T09:30:00+00:00",
+   "actual": 37132.0,
+   "p10": 37603,
+   "p50": 37963,
+   "p90": 39281,
+   "neso": 37404
+  },
+  {
+   "t": "2026-12-04T10:00:00+00:00",
+   "actual": 37049.0,
+   "p10": 37476,
+   "p50": 37978,
+   "p90": 39226,
+   "neso": 37428
+  },
+  {
+   "t": "2026-12-04T10:30:00+00:00",
+   "actual": 37145.0,
+   "p10": 37233,
+   "p50": 37603,
+   "p90": 38974,
+   "neso": 37309
+  },
+  {
+   "t": "2026-12-04T11:00:00+00:00",
+   "actual": 37053.0,
+   "p10": 37024,
+   "p50": 37463,
+   "p90": 38755,
+   "neso": 37045
+  },
+  {
+   "t": "2026-12-04T11:30:00+00:00",
+   "actual": 36842.0,
+   "p10": 36701,
+   "p50": 37080,
+   "p90": 38367,
+   "neso": 36704
+  },
+  {
+   "t": "2026-12-04T12:00:00+00:00",
+   "actual": 36861.0,
+   "p10": 36763,
+   "p50": 37222,
+   "p90": 38523,
+   "neso": 37000
+  },
+  {
+   "t": "2026-12-04T12:30:00+00:00",
+   "actual": 36459.0,
+   "p10": 36381,
+   "p50": 36750,
+   "p90": 38065,
+   "neso": 37001
+  },
+  {
+   "t": "2026-12-04T13:00:00+00:00",
+   "actual": 36726.0,
+   "p10": 36276,
+   "p50": 36618,
+   "p90": 38006,
+   "neso": 36910
+  },
+  {
+   "t": "2026-12-04T13:30:00+00:00",
+   "actual": 36805.0,
+   "p10": 35912,
+   "p50": 36597,
+   "p90": 38196,
+   "neso": 36460
+  },
+  {
+   "t": "2026-12-04T14:00:00+00:00",
+   "actual": 35813.0,
+   "p10": 35951,
+   "p50": 36672,
+   "p90": 38277,
+   "neso": 36493
+  },
+  {
+   "t": "2026-12-04T14:30:00+00:00",
+   "actual": 35681.0,
+   "p10": 35782,
+   "p50": 36588,
+   "p90": 38095,
+   "neso": 36513
+  },
+  {
+   "t": "2026-12-04T15:00:00+00:00",
+   "actual": 36578.0,
+   "p10": 35844,
+   "p50": 37033,
+   "p90": 38304,
+   "neso": 36878
+  },
+  {
+   "t": "2026-12-04T15:30:00+00:00",
+   "actual": 37086.0,
+   "p10": 36595,
+   "p50": 37883,
+   "p90": 39344,
+   "neso": 37710
+  },
+  {
+   "t": "2026-12-04T16:00:00+00:00",
+   "actual": 38285.0,
+   "p10": 37569,
+   "p50": 38722,
+   "p90": 40441,
+   "neso": 39417
+  },
+  {
+   "t": "2026-12-04T16:30:00+00:00",
+   "actual": 38984.0,
+   "p10": 38324,
+   "p50": 39338,
+   "p90": 41219,
+   "neso": 40081
+  },
+  {
+   "t": "2026-12-04T17:00:00+00:00",
+   "actual": 39129.0,
+   "p10": 39102,
+   "p50": 39552,
+   "p90": 41570,
+   "neso": 40260
+  },
+  {
+   "t": "2026-12-04T17:30:00+00:00",
+   "actual": 38979.0,
+   "p10": 38881,
+   "p50": 39756,
+   "p90": 41523,
+   "neso": 40000
+  },
+  {
+   "t": "2026-12-04T18:00:00+00:00",
+   "actual": 38644.0,
+   "p10": 38585,
+   "p50": 39309,
+   "p90": 40963,
+   "neso": 39428
+  },
+  {
+   "t": "2026-12-04T18:30:00+00:00",
+   "actual": 37965.0,
+   "p10": 37714,
+   "p50": 38914,
+   "p90": 40336,
+   "neso": 38672
+  },
+  {
+   "t": "2026-12-04T19:00:00+00:00",
+   "actual": 36778.0,
+   "p10": 37296,
+   "p50": 38321,
+   "p90": 39704,
+   "neso": 37903
+  },
+  {
+   "t": "2026-12-04T19:30:00+00:00",
+   "actual": 36355.0,
+   "p10": 36065,
+   "p50": 37580,
+   "p90": 38779,
+   "neso": 36785
+  },
+  {
+   "t": "2026-12-04T20:00:00+00:00",
+   "actual": 35643.0,
+   "p10": 35367,
+   "p50": 36177,
+   "p90": 38122,
+   "neso": 35858
+  },
+  {
+   "t": "2026-12-04T20:30:00+00:00",
+   "actual": 34423.0,
+   "p10": 34263,
+   "p50": 34708,
+   "p90": 36567,
+   "neso": 34700
+  },
+  {
+   "t": "2026-12-04T21:00:00+00:00",
+   "actual": 33416.0,
+   "p10": 32712,
+   "p50": 33173,
+   "p90": 35400,
+   "neso": 33142
+  },
+  {
+   "t": "2026-12-04T21:30:00+00:00",
+   "actual": 31991.0,
+   "p10": 31300,
+   "p50": 32582,
+   "p90": 34139,
+   "neso": 32496
+  },
+  {
+   "t": "2026-12-04T22:00:00+00:00",
+   "actual": 30613.0,
+   "p10": 29928,
+   "p50": 31001,
+   "p90": 32302,
+   "neso": 31662
+  },
+  {
+   "t": "2026-12-04T22:30:00+00:00",
+   "actual": 29234.0,
+   "p10": 28274,
+   "p50": 29491,
+   "p90": 30823,
+   "neso": 30206
+  },
+  {
+   "t": "2026-12-04T23:00:00+00:00",
+   "actual": 27813.0,
+   "p10": 26777,
+   "p50": 28163,
+   "p90": 29783,
+   "neso": 29326
+  },
+  {
+   "t": "2026-12-04T23:30:00+00:00",
+   "actual": 27419.0,
+   "p10": 25938,
+   "p50": 27232,
+   "p90": 28662,
+   "neso": 28070
+  },
+  {
+   "t": "2026-12-05T00:00:00+00:00",
+   "actual": 27312.0,
+   "p10": 26669,
+   "p50": 28349,
+   "p90": 29151,
+   "neso": 27680
+  },
+  {
+   "t": "2026-12-05T00:30:00+00:00",
+   "actual": 28125.0,
+   "p10": 27296,
+   "p50": 28503,
+   "p90": 29686,
+   "neso": 28610
+  },
+  {
+   "t": "2026-12-05T01:00:00+00:00",
+   "actual": 27667.0,
+   "p10": 26747,
+   "p50": 28243,
+   "p90": 29037,
+   "neso": 27903
+  },
+  {
+   "t": "2026-12-05T01:30:00+00:00",
+   "actual": 26982.0,
+   "p10": 26000,
+   "p50": 26812,
+   "p90": 27684,
+   "neso": 26970
+  },
+  {
+   "t": "2026-12-05T02:00:00+00:00",
+   "actual": 26656.0,
+   "p10": 24921,
+   "p50": 26035,
+   "p90": 27020,
+   "neso": 26495
+  },
+  {
+   "t": "2026-12-05T02:30:00+00:00",
+   "actual": 25730.0,
+   "p10": 24733,
+   "p50": 25487,
+   "p90": 26310,
+   "neso": 25600
+  },
+  {
+   "t": "2026-12-05T03:00:00+00:00",
+   "actual": 24900.0,
+   "p10": 24583,
+   "p50": 25151,
+   "p90": 25893,
+   "neso": 24725
+  },
+  {
+   "t": "2026-12-05T03:30:00+00:00",
+   "actual": 24002.0,
+   "p10": 23881,
+   "p50": 24572,
+   "p90": 25481,
+   "neso": 24038
+  },
+  {
+   "t": "2026-12-05T04:00:00+00:00",
+   "actual": 23481.0,
+   "p10": 23191,
+   "p50": 24027,
+   "p90": 24846,
+   "neso": 23450
+  },
+  {
+   "t": "2026-12-05T04:30:00+00:00",
+   "actual": 23034.0,
+   "p10": 23130,
+   "p50": 23888,
+   "p90": 24813,
+   "neso": 22980
+  },
+  {
+   "t": "2026-12-05T05:00:00+00:00",
+   "actual": 22629.0,
+   "p10": 23018,
+   "p50": 23888,
+   "p90": 24753,
+   "neso": 23419
+  },
+  {
+   "t": "2026-12-05T05:30:00+00:00",
+   "actual": 22476.0,
+   "p10": 23212,
+   "p50": 24164,
+   "p90": 25022,
+   "neso": 23324
+  },
+  {
+   "t": "2026-12-05T06:00:00+00:00",
+   "actual": 23429.0,
+   "p10": 24053,
+   "p50": 25001,
+   "p90": 25831,
+   "neso": 24415
+  },
+  {
+   "t": "2026-12-05T06:30:00+00:00",
+   "actual": 24092.0,
+   "p10": 24802,
+   "p50": 25415,
+   "p90": 26530,
+   "neso": 25209
+  },
+  {
+   "t": "2026-12-05T07:00:00+00:00",
+   "actual": 25522.0,
+   "p10": 26553,
+   "p50": 26996,
+   "p90": 28258,
+   "neso": 26847
+  },
+  {
+   "t": "2026-12-05T07:30:00+00:00",
+   "actual": 26407.0,
+   "p10": 27011,
+   "p50": 28021,
+   "p90": 29201,
+   "neso": 27950
+  },
+  {
+   "t": "2026-12-05T08:00:00+00:00",
+   "actual": 27920.0,
+   "p10": 28736,
+   "p50": 29938,
+   "p90": 31043,
+   "neso": 29746
+  },
+  {
+   "t": "2026-12-05T08:30:00+00:00",
+   "actual": 29167.0,
+   "p10": 30074,
+   "p50": 30672,
+   "p90": 32231,
+   "neso": 30753
+  },
+  {
+   "t": "2026-12-05T09:00:00+00:00",
+   "actual": 30241.0,
+   "p10": 31523,
+   "p50": 32415,
+   "p90": 33924,
+   "neso": 31890
+  },
+  {
+   "t": "2026-12-05T09:30:00+00:00",
+   "actual": 30779.0,
+   "p10": 31996,
+   "p50": 32687,
+   "p90": 34374,
+   "neso": 32182
+  },
+  {
+   "t": "2026-12-05T10:00:00+00:00",
+   "actual": 31504.0,
+   "p10": 32451,
+   "p50": 33152,
+   "p90": 34774,
+   "neso": 32354
+  },
+  {
+   "t": "2026-12-05T10:30:00+00:00",
+   "actual": 31630.0,
+   "p10": 32235,
+   "p50": 33157,
+   "p90": 34534,
+   "neso": 32407
+  },
+  {
+   "t": "2026-12-05T11:00:00+00:00",
+   "actual": 31859.0,
+   "p10": 31975,
+   "p50": 33268,
+   "p90": 34928,
+   "neso": 32513
+  },
+  {
+   "t": "2026-12-05T11:30:00+00:00",
+   "actual": 32215.0,
+   "p10": 32561,
+   "p50": 33575,
+   "p90": 35526,
+   "neso": 32580
+  },
+  {
+   "t": "2026-12-05T12:00:00+00:00",
+   "actual": 32606.0,
+   "p10": 33235,
+   "p50": 34173,
+   "p90": 35908,
+   "neso": 32780
+  },
+  {
+   "t": "2026-12-05T12:30:00+00:00",
+   "actual": 32477.0,
+   "p10": 33175,
+   "p50": 33914,
+   "p90": 35977,
+   "neso": 32730
+  },
+  {
+   "t": "2026-12-05T13:00:00+00:00",
+   "actual": 32547.0,
+   "p10": 33215,
+   "p50": 34158,
+   "p90": 35959,
+   "neso": 32827
+  },
+  {
+   "t": "2026-12-05T13:30:00+00:00",
+   "actual": 32771.0,
+   "p10": 32964,
+   "p50": 33936,
+   "p90": 35759,
+   "neso": 32831
+  },
+  {
+   "t": "2026-12-05T14:00:00+00:00",
+   "actual": 32900.0,
+   "p10": 32795,
+   "p50": 33868,
+   "p90": 35518,
+   "neso": 32780
+  },
+  {
+   "t": "2026-12-05T14:30:00+00:00",
+   "actual": 33118.0,
+   "p10": 33331,
+   "p50": 34174,
+   "p90": 35872,
+   "neso": 33268
+  },
+  {
+   "t": "2026-12-05T15:00:00+00:00",
+   "actual": 33746.0,
+   "p10": 33406,
+   "p50": 34325,
+   "p90": 36224,
+   "neso": 33721
+  },
+  {
+   "t": "2026-12-05T15:30:00+00:00",
+   "actual": 34335.0,
+   "p10": 34458,
+   "p50": 35285,
+   "p90": 36688,
+   "neso": 34510
+  },
+  {
+   "t": "2026-12-05T16:00:00+00:00",
+   "actual": 35618.0,
+   "p10": 36084,
+   "p50": 36453,
+   "p90": 38352,
+   "neso": 36238
+  },
+  {
+   "t": "2026-12-05T16:30:00+00:00",
+   "actual": 36387.0,
+   "p10": 36742,
+   "p50": 37292,
+   "p90": 39063,
+   "neso": 37028
+  },
+  {
+   "t": "2026-12-05T17:00:00+00:00",
+   "actual": 36908.0,
+   "p10": 36721,
+   "p50": 37520,
+   "p90": 39225,
+   "neso": 37620
+  },
+  {
+   "t": "2026-12-05T17:30:00+00:00",
+   "actual": 37398.0,
+   "p10": 36910,
+   "p50": 37716,
+   "p90": 39325,
+   "neso": 37522
+  },
+  {
+   "t": "2026-12-05T18:00:00+00:00",
+   "actual": 37500.0,
+   "p10": 36293,
+   "p50": 36921,
+   "p90": 38894,
+   "neso": 36804
+  },
+  {
+   "t": "2026-12-05T18:30:00+00:00",
+   "actual": 36533.0,
+   "p10": 35704,
+   "p50": 36143,
+   "p90": 38261,
+   "neso": 36089
+  },
+  {
+   "t": "2026-12-05T19:00:00+00:00",
+   "actual": 36024.0,
+   "p10": 35275,
+   "p50": 35711,
+   "p90": 37741,
+   "neso": 35821
+  },
+  {
+   "t": "2026-12-05T19:30:00+00:00",
+   "actual": 34607.0,
+   "p10": 34376,
+   "p50": 34928,
+   "p90": 36578,
+   "neso": 34781
+  },
+  {
+   "t": "2026-12-05T20:00:00+00:00",
+   "actual": 33539.0,
+   "p10": 33172,
+   "p50": 34066,
+   "p90": 35327,
+   "neso": 33647
+  },
+  {
+   "t": "2026-12-05T20:30:00+00:00",
+   "actual": 32849.0,
+   "p10": 32537,
+   "p50": 33204,
+   "p90": 34662,
+   "neso": 32970
+  },
+  {
+   "t": "2026-12-05T21:00:00+00:00",
+   "actual": 31827.0,
+   "p10": 31584,
+   "p50": 32214,
+   "p90": 33730,
+   "neso": 31950
+  },
+  {
+   "t": "2026-12-05T21:30:00+00:00",
+   "actual": 30530.0,
+   "p10": 30322,
+   "p50": 30870,
+   "p90": 32042,
+   "neso": 30571
+  },
+  {
+   "t": "2026-12-05T22:00:00+00:00",
+   "actual": 29402.0,
+   "p10": 28680,
+   "p50": 29732,
+   "p90": 30918,
+   "neso": 29220
+  },
+  {
+   "t": "2026-12-05T22:30:00+00:00",
+   "actual": 27998.0,
+   "p10": 27451,
+   "p50": 28330,
+   "p90": 29640,
+   "neso": 28887
+  },
+  {
+   "t": "2026-12-05T23:00:00+00:00",
+   "actual": 27134.0,
+   "p10": 26241,
+   "p50": 27054,
+   "p90": 28389,
+   "neso": 27891
+  },
+  {
+   "t": "2026-12-05T23:30:00+00:00",
+   "actual": 26424.0,
+   "p10": 25635,
+   "p50": 26407,
+   "p90": 27660,
+   "neso": 27260
+  }
+ ],
+ "importance": [
+  {
+   "feature": "lag_7d_ratio",
+   "gain": 527226.2375,
+   "share": 0.358
+  },
+  {
+   "feature": "lag_14d_ratio",
+   "gain": 171227.5074,
+   "share": 0.1163
+  },
+  {
+   "feature": "lag_2d_ratio",
+   "gain": 91452.8356,
+   "share": 0.0621
+  },
+  {
+   "feature": "temperature_24h",
+   "gain": 59167.4224,
+   "share": 0.0402
+  },
+  {
+   "feature": "doy_sin",
+   "gain": 54502.7311,
+   "share": 0.037
+  },
+  {
+   "feature": "settlement_period",
+   "gain": 53767.5922,
+   "share": 0.0365
+  },
+  {
+   "feature": "temperature_change_7d",
+   "gain": 46438.5525,
+   "share": 0.0315
+  },
+  {
+   "feature": "level_7d",
+   "gain": 43317.802,
+   "share": 0.0294
+  },
+  {
+   "feature": "day_of_week",
+   "gain": 41561.6298,
+   "share": 0.0282
+  },
+  {
+   "feature": "doy_cos",
+   "gain": 37768.1701,
+   "share": 0.0256
+  },
+  {
+   "feature": "daily_mean_2d_ratio",
+   "gain": 36528.0459,
+   "share": 0.0248
+  },
+  {
+   "feature": "night_1d_ratio",
+   "gain": 35167.4866,
+   "share": 0.0239
+  }
+ ],
+ "track": [
+  {
+   "date": "2026-10-22",
+   "model": 1.7061817377777708,
+   "neso": 1.6747942991466604
+  },
+  {
+   "date": "2026-10-23",
+   "model": 2.8598011419967997,
+   "neso": 1.9485404564357374
+  },
+  {
+   "date": "2026-10-24",
+   "model": 5.967074995867688,
+   "neso": 2.892924508049904
+  },
+  {
+   "date": "2026-10-25",
+   "model": 6.0341524543081855,
+   "neso": 1.8921195752762914
+  },
+  {
+   "date": "2026-10-26",
+   "model": 2.1427064179994497,
+   "neso": 3.1368282293102436
+  },
+  {
+   "date": "2026-10-27",
+   "model": 2.2962233429714205,
+   "neso": 3.73607503763982
+  },
+  {
+   "date": "2026-10-28",
+   "model": 1.6111373646821125,
+   "neso": 3.291144239613041
+  },
+  {
+   "date": "2026-10-29",
+   "model": 2.519878458645236,
+   "neso": 2.5116911301823275
+  },
+  {
+   "date": "2026-10-30",
+   "model": 2.3099169802521478,
+   "neso": 3.2570003687474585
+  },
+  {
+   "date": "2026-10-31",
+   "model": 3.120258812637437,
+   "neso": 2.947462723009159
+  },
+  {
+   "date": "2026-11-01",
+   "model": 3.1564718541404164,
+   "neso": 2.889167272849452
+  },
+  {
+   "date": "2026-11-02",
+   "model": 1.294496626333659,
+   "neso": 1.6272989377040883
+  },
+  {
+   "date": "2026-11-03",
+   "model": 1.8688540751357896,
+   "neso": 1.5420737590117495
+  },
+  {
+   "date": "2026-11-04",
+   "model": 2.5257250770387207,
+   "neso": 2.498153834606175
+  },
+  {
+   "date": "2026-11-05",
+   "model": 3.7255062043900855,
+   "neso": 3.060098344973276
+  },
+  {
+   "date": "2026-11-06",
+   "model": 1.7751289889775392,
+   "neso": 1.812812064051766
+  },
+  {
+   "date": "2026-11-07",
+   "model": 1.4072254815180116,
+   "neso": 1.0393880814066752
+  },
+  {
+   "date": "2026-11-08",
+   "model": 4.864966824688109,
+   "neso": 1.3550426945990817
+  },
+  {
+   "date": "2026-11-09",
+   "model": 2.7897257910836966,
+   "neso": 1.7153848609258524
+  },
+  {
+   "date": "2026-11-10",
+   "model": 1.6365347820942158,
+   "neso": 1.8954439322225163
+  },
+  {
+   "date": "2026-11-11",
+   "model": 1.5858079816708368,
+   "neso": 1.3125038166612586
+  },
+  {
+   "date": "2026-11-12",
+   "model": 1.9568175920733604,
+   "neso": 3.510277767988356
+  },
+  {
+   "date": "2026-11-13",
+   "model": 4.331262766159187,
+   "neso": 2.670971464672945
+  },
+  {
+   "date": "2026-11-14",
+   "model": 2.3296278553749614,
+   "neso": 1.8405350149464637
+  },
+  {
+   "date": "2026-11-15",
+   "model": 2.1568311807276808,
+   "neso": 5.584778566218624
+  },
+  {
+   "date": "2026-11-16",
+   "model": 1.8690067106550887,
+   "neso": 2.727509315464545
+  },
+  {
+   "date": "2026-11-17",
+   "model": 2.1596824796434597,
+   "neso": 1.5049948497486676
+  },
+  {
+   "date": "2026-11-18",
+   "model": 2.3196983812315,
+   "neso": 2.165194995605066
+  },
+  {
+   "date": "2026-11-19",
+   "model": 2.0603928763782675,
+   "neso": 2.1628565555077004
+  },
+  {
+   "date": "2026-11-20",
+   "model": 2.4621375502510605,
+   "neso": 1.6338144429349222
+  },
+  {
+   "date": "2026-11-21",
+   "model": 2.3262844853768154,
+   "neso": 1.9887946250499573
+  },
+  {
+   "date": "2026-11-22",
+   "model": 2.720672693857347,
+   "neso": 2.286291160132251
+  },
+  {
+   "date": "2026-11-23",
+   "model": 2.78420158676848,
+   "neso": 2.5966094688090218
+  },
+  {
+   "date": "2026-11-24",
+   "model": 1.4494890248475565,
+   "neso": 2.330429243599198
+  },
+  {
+   "date": "2026-11-25",
+   "model": 1.9286843462721481,
+   "neso": 1.1474535233853502
+  },
+  {
+   "date": "2026-11-26",
+   "model": 1.5390619550096214,
+   "neso": 1.4284642879164506
+  },
+  {
+   "date": "2026-11-27",
+   "model": 1.7908826226973984,
+   "neso": 1.4739704078371862
+  },
+  {
+   "date": "2026-11-28",
+   "model": 2.402957579597749,
+   "neso": 1.7701161960043412
+  },
+  {
+   "date": "2026-11-29",
+   "model": 2.0576926049027864,
+   "neso": 2.4461582729486704
+  },
+  {
+   "date": "2026-11-30",
+   "model": 1.2314753754687726,
+   "neso": 1.2632454245945746
+  },
+  {
+   "date": "2026-12-01",
+   "model": 1.8019700661410054,
+   "neso": 1.2516301515609722
+  },
+  {
+   "date": "2026-12-02",
+   "model": 2.025233870319404,
+   "neso": 1.9461143059888404
+  },
+  {
+   "date": "2026-12-03",
+   "model": 1.762504311379064,
+   "neso": 1.5815170331618678
+  },
+  {
+   "date": "2026-12-04",
+   "model": 0.9802889792721887,
+   "neso": 1.8604353569591603
+  },
+  {
+   "date": "2026-12-05",
+   "model": 1.8535731640153708,
+   "neso": 2.0164322449581316
+  },
+  {
+   "date": "2026-12-06",
+   "model": 2.967225669366931,
+   "neso": 1.737635630833612
+  },
+  {
+   "date": "2026-12-07",
+   "model": 1.0985007743717876,
+   "neso": 1.1907869282960197
+  },
+  {
+   "date": "2026-12-08",
+   "model": 1.4956767479257145,
+   "neso": 1.1284168094422198
+  },
+  {
+   "date": "2026-12-09",
+   "model": 1.1778357454002635,
+   "neso": 1.608386604497088
+  },
+  {
+   "date": "2026-12-10",
+   "model": 1.080455101000652,
+   "neso": 2.1491095633798825
+  },
+  {
+   "date": "2026-12-11",
+   "model": 2.3381006424224955,
+   "neso": 1.3754828355357172
+  },
+  {
+   "date": "2026-12-12",
+   "model": 4.149986256133781,
+   "neso": 2.3146641485474158
+  },
+  {
+   "date": "2026-12-13",
+   "model": 3.1713224402935953,
+   "neso": 1.6336292747934638
+  },
+  {
+   "date": "2026-12-14",
+   "model": 2.088296111664829,
+   "neso": 1.2988562177972955
+  },
+  {
+   "date": "2026-12-15",
+   "model": 2.0450343226411287,
+   "neso": 1.9640161528504434
+  },
+  {
+   "date": "2026-12-16",
+   "model": 1.5327251400455821,
+   "neso": 1.355732965665052
+  },
+  {
+   "date": "2026-12-17",
+   "model": 1.4485048606197204,
+   "neso": 1.2257197716295425
+  },
+  {
+   "date": "2026-12-18",
+   "model": 1.6244563215254793,
+   "neso": 3.35597228927799
+  },
+  {
+   "date": "2026-12-19",
+   "model": 1.741338506373084,
+   "neso": 1.3284735317755758
+  },
+  {
+   "date": "2026-12-20",
+   "model": 1.2871256896615,
+   "neso": 1.7591585243658705
+  },
+  {
+   "date": "2026-12-21",
+   "model": 2.7632379190336467,
+   "neso": 1.7590982762513963
+  },
+  {
+   "date": "2026-12-22",
+   "model": 4.00846876620805,
+   "neso": 2.05667702182645
+  },
+  {
+   "date": "2026-12-23",
+   "model": 1.9075829231048471,
+   "neso": 1.872379751971014
+  },
+  {
+   "date": "2026-12-24",
+   "model": 8.425480394199369,
+   "neso": 6.675909897198842
+  },
+  {
+   "date": "2026-12-25",
+   "model": 8.221214788509622,
+   "neso": 6.927944635782062
+  }
+ ]
+}
