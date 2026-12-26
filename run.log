@@ -1,0 +1,31 @@
+2026-12-26 14:19:23,482 INFO fetching demand
+2026-12-26 14:19:27,519 INFO downloaded demand_2025.csv (1.9 MB)
+2026-12-26 14:19:30,433 INFO downloaded demand_2026.csv (1.7 MB)
+2026-12-26 14:19:30,666 INFO demand: 156,528 half hours, 2018-01-01 to 2026-12-05
+2026-12-26 14:19:30,667 INFO fetching elexon
+2026-12-26 14:19:33,282 INFO elexon: 4,350 half hours up to 2026-12-26
+2026-12-26 14:19:33,282 INFO fetching neso
+2026-12-26 14:19:36,189 INFO downloaded day_ahead_forecast.csv (10.0 MB)
+2026-12-26 14:19:36,228 INFO neso forecast: 100,573 half hours up to 2026-12-26
+2026-12-26 14:19:36,228 INFO fetching holidays
+2026-12-26 14:19:36,356 INFO downloaded bank-holidays.json (0.0 MB)
+2026-12-26 14:19:36,358 INFO holidays: 83 days
+2026-12-26 14:19:36,359 INFO fetching weather
+2026-12-26 14:19:43,167 INFO weather: 78,816 hours up to 2026-12-28 23:00:00+00:00
+2026-12-26 14:19:43,188 INFO day-ahead weather: 17,328 hours from 2025-01-01 00:00:00+00:00
+2026-12-26 14:19:43,218 INFO elexon calibration on 3362 half hours: ND = 1.0040 * INDO + -67 (0.17% error)
+2026-12-26 14:19:43,421 INFO backtest weather: day-ahead forecasts for 99% of test hours
+2026-12-26 14:19:59,340 INFO quantile 0.1: 844 trees
+2026-12-26 14:20:23,523 INFO quantile 0.5: 1995 trees
+2026-12-26 14:20:30,701 INFO quantile 0.9: 502 trees
+2026-12-26 14:20:30,945 INFO 80% range widened by 0.0087 of the level
+2026-12-26 14:20:32,735 INFO backtest: {"test_start": "2025-01-01", "test_end": "2026-12-05", "test_half_hours": 33784, "model_mape": 3.199342884926182, "model_mae_mw": 798.8985237976561, "naive_mape": 8.421027922322402, "interval_coverage": 64.42102770542269, "compared_half_hours": 33784, "model_mape_vs_outturn": 3.1995263180749545, "neso_mape": 2.8862339805236252, "test_weather": "day-ahead"}
+2026-12-26 14:20:43,504 INFO quantile 0.1: 311 trees
+2026-12-26 14:21:12,287 INFO quantile 0.5: 1966 trees
+2026-12-26 14:21:22,376 INFO quantile 0.9: 594 trees
+2026-12-26 14:21:22,576 INFO 80% range widened by 0.0123 of the level
+2026/12/26 14:21:23 INFO mlflow.tracking.fluent: Experiment with name 'day-ahead-demand' does not exist. Creating a new experiment.
+2026-12-26 14:21:23,541 INFO elexon calibration on 3362 half hours: ND = 1.0040 * INDO + -67 (0.17% error)
+2026-12-26 14:21:25,519 INFO forecast for 2026-12-27: peak 30685 MW, total 576.7 GWh
+2026-12-26 14:21:25,819 INFO elexon calibration on 3362 half hours: ND = 1.0040 * INDO + -67 (0.17% error)
+2026-12-26 14:21:25,942 INFO site written to site
