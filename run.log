@@ -1,0 +1,41 @@
+2027-01-02 14:41:36,652 INFO fetching demand
+2027-01-02 14:41:41,764 INFO downloaded demand_2026.csv (1.9 MB)
+2027-01-02 14:41:41,764 WARNING no demand file listed for 2027
+2027-01-02 14:41:41,960 INFO demand: 157,776 half hours, 2018-01-01 to 2026-12-31
+2027-01-02 14:41:41,960 INFO fetching elexon
+2027-01-02 14:41:44,657 INFO elexon: 4,351 half hours up to 2027-01-02
+2027-01-02 14:41:44,657 INFO fetching neso
+2027-01-02 14:41:48,434 INFO downloaded day_ahead_forecast.csv (10.1 MB)
+2027-01-02 14:41:48,474 INFO neso forecast: 100,909 half hours up to 2027-01-02
+2027-01-02 14:41:48,474 INFO fetching holidays
+2027-01-02 14:41:48,525 INFO downloaded bank-holidays.json (0.0 MB)
+2027-01-02 14:41:48,527 INFO holidays: 83 days
+2027-01-02 14:41:48,527 INFO fetching weather
+2027-01-02 14:41:51,209 WARNING request failed (429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=51.507%2C52.486%2C53.48%2C53.801%2C55.864%2C54.978%2C51.455%2C51.481&longitude=-0.128%2C-1.89%2C-2.242%2C-1.549%2C-4.252%2C-1.618%2C-2.588%2C-3.179&hourly=temperature_2m%2Cshortwave_radiation%2Cwind_speed_10m%2Ccloud_cover&timezone=UTC&past_days=14&forecast_days=3), retrying in 65 s
+2027-01-02 14:42:56,216 WARNING request failed (429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=51.507%2C52.486%2C53.48%2C53.801%2C55.864%2C54.978%2C51.455%2C51.481&longitude=-0.128%2C-1.89%2C-2.242%2C-1.549%2C-4.252%2C-1.618%2C-2.588%2C-3.179&hourly=temperature_2m%2Cshortwave_radiation%2Cwind_speed_10m%2Ccloud_cover&timezone=UTC&past_days=14&forecast_days=3), retrying in 130 s
+2027-01-02 14:45:06,247 WARNING request failed (429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=51.507%2C52.486%2C53.48%2C53.801%2C55.864%2C54.978%2C51.455%2C51.481&longitude=-0.128%2C-1.89%2C-2.242%2C-1.549%2C-4.252%2C-1.618%2C-2.588%2C-3.179&hourly=temperature_2m%2Cshortwave_radiation%2Cwind_speed_10m%2Ccloud_cover&timezone=UTC&past_days=14&forecast_days=3), retrying in 195 s
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/bin/energyforecast", line 6, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/energyforecast/cli.py", line 81, in main
+    fetch(SOURCES)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/energyforecast/cli.py", line 27, in fetch
+    steps[name]()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/energyforecast/cli.py", line 23, in <lambda>
+    "weather": lambda: weather.clean(weather.fetch(raw), clean),
+                                     ^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/energyforecast/sources/weather.py", line 86, in fetch
+    recent.write_text(json.dumps(http.get_json(METEO_FORECAST_URL, params)))
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/energyforecast/http.py", line 39, in get_json
+    return _retry(go)
+           ^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/energyforecast/http.py", line 21, in _retry
+    return fn()
+           ^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/energyforecast/http.py", line 36, in go
+    r.raise_for_status()
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/requests/models.py", line 1167, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=51.507%2C52.486%2C53.48%2C53.801%2C55.864%2C54.978%2C51.455%2C51.481&longitude=-0.128%2C-1.89%2C-2.242%2C-1.549%2C-4.252%2C-1.618%2C-2.588%2C-3.179&hourly=temperature_2m%2Cshortwave_radiation%2Cwind_speed_10m%2Ccloud_cover&timezone=UTC&past_days=14&forecast_days=3
